@@ -83,6 +83,21 @@ One-time setup:
 - Changes to the workflow and scripts need `swprojectlead` approval (`.github/**`,
   `scripts/**`).
 
+## Releases with PDF (`release`)
+
+[release.yml](../.github/workflows/release.yml) runs when a tag
+`privacy-policy-v*` or `terms-of-use-v*` is pushed. It runs
+[release_info.py](../scripts/release_info.py), which releases every language file
+of that document whose front-matter `version` equals the tag version, and fails
+if none match. It builds a PDF per file (pandoc and weasyprint), puts the
+CHANGELOG entry in the release notes and marks the release as a pre-release unless
+the status is `approved`. It uses the default `GITHUB_TOKEN`, no extra secret.
+
+The tag ruleset above matters here: anyone who can create a matching tag can
+publish a release, so restrict tag creation to maintainers. Also check
+Settings > Actions > General > Workflow permissions allows workflows to create
+releases (Read and write permissions).
+
 ## Note
 
 Issues and PRs on a public repository are public. The issue forms include a

@@ -16,7 +16,7 @@ jobs:
       - uses: DavidAnson/markdownlint-cli2-action@v16
         with:
           globs: "**/*.md"
-          config: .github/markdownlint.jsonc
+          config: .github/.markdownlint.jsonc
 
   links:
     runs-on: ubuntu-latest

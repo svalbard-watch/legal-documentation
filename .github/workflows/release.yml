@@ -1,0 +1,50 @@
+name: release
+
+# Publishes a GitHub Release with the changed document(s) as PDF whenever a
+# tag privacy-policy-vX.Y.Z or terms-of-use-vX.Y.Z is pushed.
+
+on:
+  push:
+    tags:
+      - "privacy-policy-v*"
+      - "terms-of-use-v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prepare release
+        run: python scripts/release_info.py "$GITHUB_REF_NAME" release
+
+      - name: Install PDF tools
+        run: sudo apt-get update && sudo apt-get install -y pandoc weasyprint
+
+      - name: Build PDFs
+        run: |
+          while IFS=$'\t' read -r file version status effective; do
+            out="release/${file%.md}_v${version}.pdf"
+            [ "$effective" = "null" ] && effective="not yet set"
+            pandoc "$file" -f markdown -t html5 --standalone \
+              --metadata "subtitle=Version ${version} (${status}), effective: ${effective}" \
+              --css scripts/pdf.css --pdf-engine=weasyprint -o "$out"
+            echo "Built $out"
+          done < release/files.tsv
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          flags=""
+          [ "$(cat release/prerelease.txt)" = "true" ] && flags="--prerelease"
+          gh release create "$GITHUB_REF_NAME" release/*.pdf \
+            --title "$GITHUB_REF_NAME" \
+            --notes-file release/notes.md \
+            --verify-tag $flags

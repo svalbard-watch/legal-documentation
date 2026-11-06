@@ -15,7 +15,9 @@ confidential details.**
    [CHANGELOG.md](CHANGELOG.md) entry (from your latest commit message) and opens
    the PR. Complete the PR description. CI must pass.
 5. **Review.** Code Owners (UNIS DPO, legal adviser, project lead) must approve. Merging without approval is blocked.
-6. **Tag.** After merge, tag the commit: `privacy-policy-vX.Y.Z` and/or `terms-of-use-vX.Y.Z`.
+6. **Tag.** After merge, tag the commit: `privacy-policy-vX.Y.Z` and/or
+   `terms-of-use-vX.Y.Z`, matching the `version` in the front-matter. A GitHub
+   Release with the document as PDF is then created automatically.
 7. **Notify.** If the PR template says users must be notified, coordinate with the app team before the change goes live.
 
 ## Status values

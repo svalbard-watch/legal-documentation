@@ -64,14 +64,21 @@ If no pull request appears after a few minutes, open the **Actions** tab, check 
 
 ## 6. After the merge
 
-Tag the release so the app can use a fixed version. Only maintainers can do this.
+Tag the merged commit so the app can use a fixed version. Only maintainers can do this. The release and its PDF are then created automatically.
 
-1. Go to **Releases** and click **Draft a new release**.
-2. In **Choose a tag**, type the new tag and select **Create new tag**:
-   - `privacy-policy-vX.Y.Z` for the Privacy Policy,
-   - `terms-of-use-vX.Y.Z` for the Terms of Use.
-3. Use the version from the front-matter (for example `privacy-policy-v1.1.0`).
-4. Click **Publish release**.
+Create only the **tag**, never the release by hand. A manually created release stops the automation from running.
+
+- `privacy-policy-vX.Y.Z` for the Privacy Policy,
+- `terms-of-use-vX.Y.Z` for the Terms of Use,
+
+using exactly the `version` from the front-matter, for example `privacy-policy-v1.1.0`. Ask the project lead to create it, or run, from an up-to-date copy of `main`:
+
+```
+git tag privacy-policy-v1.1.0
+git push origin privacy-policy-v1.1.0
+```
+
+Within a few minutes, the **Releases** page shows the new release with the document as a PDF attached and the changelog entry as notes. Releases of documents whose `status` is not `approved` are marked **Pre-release**. If it fails, the tag version probably does not match the document's `version`. Check the `release` run in the **Actions** tab, delete the tag and tag again.
 
 If the change requires users to be notified, tell the app team before it goes live.
 
