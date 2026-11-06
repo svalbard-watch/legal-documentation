@@ -65,8 +65,14 @@ jobs:
           while read -r tag; do
             dir="release/$tag"
             while IFS=$'\t' read -r file version status effective; do
-              pandoc "$file" -f markdown -t html5 --standalone \
-                --metadata "subtitle=Version ${version}, effective ${effective}" \
+              [ "$effective" = "null" ] && effective="not yet set"
+              # Drop the YAML front-matter: the body already starts with the
+              # title (# heading), so pandoc must not print the title again.
+              awk 'NR==1 && /^---/ {f=1; next} f && /^---/ {f=0; next} !f' "$file" > "$dir/body.md"
+              printf '<p class="subtitle">Version %s, effective %s</p>\n' "$version" "$effective" > "$dir/meta.html"
+              pandoc "$dir/body.md" -f markdown -t html5 --standalone \
+                --metadata "pagetitle=${file%.md}" \
+                --include-before-body "$dir/meta.html" \
                 --css scripts/pdf.css --pdf-engine=weasyprint \
                 -o "$dir/${file%.md}_v${version}.pdf"
               echo "Built $dir/${file%.md}_v${version}.pdf"
