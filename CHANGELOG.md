@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to the legal documents are recorded here. Versions follow
+[Semantic Versioning](https://semver.org/): MAJOR for changes that need user
+notification or re-consent, MINOR for substantive clarifications, PATCH for
+typos and formatting. Each document is versioned independently and tagged
+`privacy-policy-vX.Y.Z` or `terms-of-use-vX.Y.Z`.
+
+## Privacy Policy (`privacy_policy_EN.md`)
+
+### 0.0.1 - Unreleased
+
+- Placeholder document (title and draft banner only).
+
+## Terms of Use (`term_of_use_EN.md`)
+
+### 0.0.1 - Unreleased
+
+- Placeholder document (title and draft banner only).

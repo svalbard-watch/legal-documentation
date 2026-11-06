@@ -1,0 +1,87 @@
+name: Data processing change
+description: A new or changed way Svalbard Watch processes personal data
+title: "[Data] "
+labels: ["data-processing", "needs-dpo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Do not include personal data or confidential information.
+  - type: dropdown
+    id: change-type
+    attributes:
+      label: What is changing?
+      multiple: true
+      options:
+        - New data category
+        - Changed purpose
+        - New recipient or processor
+        - Changed retention period
+        - Transfer outside the EEA
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What data is processed and how it changes.
+    validations:
+      required: true
+  - type: textarea
+    id: data-subjects
+    attributes:
+      label: Data categories and data subjects
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+    validations:
+      required: true
+  - type: input
+    id: legal-basis
+    attributes:
+      label: Legal basis (GDPR art. 6, and art. 9 if relevant)
+      description: Write "TBD" if unknown, the DPO will assess.
+  - type: input
+    id: retention
+    attributes:
+      label: Retention period
+  - type: textarea
+    id: recipients
+    attributes:
+      label: Recipients, processors and transfer mechanism
+  - type: dropdown
+    id: dpia
+    attributes:
+      label: DPIA or record of processing update needed?
+      options:
+        - Unknown (DPO to assess)
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: dropdown
+    id: notify
+    attributes:
+      label: Do users need to be notified or re-consent?
+      options:
+        - Unknown (DPO to assess)
+        - Notify only
+        - Re-consent
+        - "No"
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Target date for the change to go live
+  - type: checkboxes
+    id: public-check
+    attributes:
+      label: Confirmation
+      options:
+        - label: This issue contains no personal data or confidential information (the repository is public).
+          required: true
