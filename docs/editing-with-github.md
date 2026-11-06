@@ -55,6 +55,7 @@ If no pull request appears after a few minutes, open the **Actions** tab, check 
 ## 5. Checks and review
 
 - Open the pull request and add a short description of what changes and why. Check the checklist items that apply.
+- **Start the checks.** A PR opened by the automation has no checks running yet. Click **Close pull request**, then **Reopen pull request**. The checks start within a few seconds. Do this before asking for reviews, because new commits reset approvals.
 - At the bottom of the pull request, wait for the checks to finish.
   - `frontmatter` fails if the version was not increased or a front-matter key is missing. The error message says which. Fix it by editing the file on the same branch.
   - `markdownlint` and `links` report formatting problems and broken links.
