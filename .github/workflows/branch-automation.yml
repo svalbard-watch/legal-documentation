@@ -1,0 +1,89 @@
+name: branch-automation
+
+# When a branch is pushed (for example from "Commit changes > new branch" in the
+# GitHub web editor): add the CHANGELOG entry for any bumped document version,
+# then open a pull request if there is none yet.
+
+on:
+  push:
+    branches-ignore: [main]
+
+concurrency:
+  group: branch-automation-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  changelog-and-pr:
+    runs-on: ubuntu-latest
+    steps:
+      # Scripts come from main, never from the pushed branch, because this job
+      # holds a token that can push. The branch is checked out separately.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: trusted
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          path: branch
+          fetch-depth: 0
+          token: ${{ secrets.BOT_PUSH_TOKEN }}
+
+      - name: Add changelog entry
+        id: changelog
+        working-directory: branch
+        env:
+          BASE_REF: main
+        run: |
+          export PR_TITLE="$(git log -1 --pretty=%s --invert-grep --grep='^Add changelog entry$')"
+          python3 ../trusted/scripts/add_changelog_entry.py
+          if ! git diff --quiet CHANGELOG.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add CHANGELOG.md
+            git commit -m "Add changelog entry"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Open pull request
+        working-directory: branch
+        env:
+          GH_TOKEN: ${{ secrets.BOT_PUSH_TOKEN }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          if [ "$(git rev-list --count origin/main..HEAD)" = "0" ]; then
+            echo "Branch has no changes compared to main, no PR needed."
+            exit 0
+          fi
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')" ]; then
+            echo "A pull request already exists for $BRANCH."
+            exit 0
+          fi
+          # Branch names like "issue-12-add-analytics" link the issue.
+          issue="$(echo "$BRANCH" | sed -n 's|^.*issue-\([0-9][0-9]*\).*$|\1|p')"
+          closes=""
+          [ -n "$issue" ] && closes="Closes #$issue"
+          cat > ../body.md <<EOF
+          ## Summary
+
+          ${closes:-Closes #}
+
+          Opened automatically. Add a description of what changes and why. This PR is public: no personal data or confidential details.
+
+          ## Checklist
+
+          - [ ] Linked issue (data processing or terms change)
+          - [ ] DPO has reviewed (required for any data processing change)
+          - [ ] Legal adviser has reviewed
+          - [ ] Users must be notified or re-consent: yes / no
+          - [ ] No personal data or confidential information in this PR
+
+          Version bump and CHANGELOG entry are handled automatically.
+          EOF
+          sed -i 's/^          //' ../body.md
+          gh pr create --base main --head "$BRANCH" \
+            --title "$(git log -1 --pretty=%s --invert-grep --grep='^Add changelog entry$')" \
+            --body-file ../body.md

@@ -32,27 +32,31 @@ You do not need Git or any tool installed. Everything below is done in the brows
 | Meaningful clarification, no change for users | `1.0.0` to `1.1.0` |
 | Typo or formatting | `1.0.0` to `1.0.1` |
 
-## 3. Update the changelog
-
-In the same branch, open `CHANGELOG.md`, click the pencil icon and add one line
-under the right document, with the new version number and what changed. Both
-files must be part of the same pull request.
-
-To edit a second file on the same branch, choose that branch in the branch
-selector at the top left of the **Code** tab before you click the pencil icon.
-
-## 4. Save and open a pull request
+## 3. Save the change
 
 1. Click **Commit changes**.
-2. Write a short message, such as `Add analytics to privacy policy`.
-3. Choose **Create a new branch for this commit and start a pull request**, then **Propose changes**.
-4. On the next page, fill in the template. Write `Closes #12` (your issue number) in the summary.
-5. Click **Create pull request**.
+2. Write a short message, such as `Add analytics to privacy policy`. This becomes the changelog line and the PR title, so make it clear.
+3. Choose **Create a new branch for this commit**. Name the branch `issue-12-short-description`, using your issue number, so the PR links your issue automatically.
+4. Click **Propose changes**. If GitHub then shows a "Open a pull request" page, you can close it. The next step happens on its own.
+
+## 4. The changelog and pull request are created for you
+
+Within about a minute of saving the branch, an automated job:
+
+- adds an entry to `CHANGELOG.md` for each document whose `version` you increased, using your commit message,
+- opens a pull request with the checklist filled in.
+
+Open the **Pull requests** tab to find it. You do not need to edit `CHANGELOG.md`. If you want different wording, edit the line in the changelog on the same branch. The job will not overwrite it.
+
+If you edit a second file, switch to the same branch in the branch selector at the top left of the **Code** tab before you click the pencil icon.
+
+If no pull request appears after a few minutes, open the **Actions** tab, check the `branch-automation` run, and tell the project lead.
 
 ## 5. Checks and review
 
+- Open the pull request and add a short description of what changes and why. Check the checklist items that apply.
 - At the bottom of the pull request, wait for the checks to finish.
-  - `frontmatter` fails if the version was not increased, the changelog was not updated or a front-matter key is missing. The error message says which. Fix it by editing the file on the same branch.
+  - `frontmatter` fails if the version was not increased or a front-matter key is missing. The error message says which. Fix it by editing the file on the same branch.
   - `markdownlint` and `links` report formatting problems and broken links.
 - The pull request needs approval from each of the DPO, legal adviser and project lead teams. GitHub requests their review automatically.
 - If a reviewer asks for changes, edit the file on the same branch. New commits require everyone to approve again.

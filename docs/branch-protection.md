@@ -62,6 +62,27 @@ team membership (a GitHub App with Organization "Members: read", or a token from
 an org member with `read:org`). The default `GITHUB_TOKEN` cannot read teams.
 Without the secret the check fails.
 
+## Automatic changelog and PR (`branch-automation`)
+
+[branch-automation.yml](../.github/workflows/branch-automation.yml) runs on every
+push to a branch other than `main`. It adds the CHANGELOG entry for bumped
+document versions (via [add_changelog_entry.py](../scripts/add_changelog_entry.py))
+and opens a PR if none exists. The scripts are always taken from `main`, never
+from the pushed branch.
+
+One-time setup:
+
+- Add the secret `BOT_PUSH_TOKEN`: a GitHub App token or fine-grained token
+  with Contents: write and Pull requests: write on this repository. The default
+  `GITHUB_TOKEN` is not enough: pushes and PRs it creates do not trigger the
+  other workflows, so the required checks would never run on the bot's commit.
+- The bot's commit changes the head commit, so it resets approvals. It runs
+  within a minute of the push, before reviewers are asked.
+- If the token belongs to a person, branch pushes by it are attributed to that
+  person. Prefer a GitHub App.
+- Changes to the workflow and scripts need `swprojectlead` approval (`.github/**`,
+  `scripts/**`).
+
 ## Note
 
 Issues and PRs on a public repository are public. The issue forms include a
