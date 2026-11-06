@@ -45,8 +45,10 @@ def main():
             errors.append(f"{path}: version '{fm['version']}' is not X.Y.Z")
         if fm.get("status") not in STATUSES:
             errors.append(f"{path}: status must be one of {sorted(STATUSES)}")
-        if fm.get("status") == "approved" and fm.get("effective_date") in (None, "", "null"):
-            errors.append(f"{path}: approved documents need an effective_date")
+        if fm.get("status") == "approved":
+            for key in ("effective_date", "last_reviewed"):
+                if fm.get(key) in (None, "", "null"):
+                    errors.append(f"{path}: approved documents need {key}")
 
     base = os.environ.get("BASE_REF")
     if base and not errors:

@@ -22,7 +22,7 @@ You do not need Git or any tool installed. Everything below is done in the brows
 4. Make the text change. At the top of the file, in the front-matter between the `---` lines:
    - increase `version` (see below),
    - set `last_reviewed` to today's date, like `2026-11-06`,
-   - leave `status` as it is unless the reviewers ask otherwise.
+   - **to publish this version on merge**, also set `status: approved` and `effective_date` (the date the text takes effect, like `2026-12-01`). Leave `status: draft` or `in-review` if the change should not be published yet.
 
 ### Which version number?
 
@@ -64,21 +64,18 @@ If no pull request appears after a few minutes, open the **Actions** tab, check 
 
 ## 6. After the merge
 
-Tag the merged commit so the app can use a fixed version. Only maintainers can do this. The release and its PDF are then created automatically.
+Nothing to do. Merging publishes the release by itself, when the merged change shows the document was approved:
 
-Create only the **tag**, never the release by hand. A manually created release stops the automation from running.
+- the document's `version` was increased,
+- `status` is `approved`, and `effective_date` and `last_reviewed` are set,
+- `CHANGELOG.md` has an entry for that version (added automatically),
+- the change came through a merged pull request, which needs approval from all three teams.
 
-- `privacy-policy-vX.Y.Z` for the Privacy Policy,
-- `terms-of-use-vX.Y.Z` for the Terms of Use,
+Within a few minutes, the **Releases** page shows a release named `privacy-policy-vX.Y.Z` or `terms-of-use-vX.Y.Z`, with the document as a PDF and the changelog entry as notes. The tag is created for you.
 
-using exactly the `version` from the front-matter, for example `privacy-policy-v1.1.0`. Ask the project lead to create it, or run, from an up-to-date copy of `main`:
+If the change is still `draft` or `in-review`, nothing is published. Publish later with a new PR that bumps the version again and sets `status: approved`.
 
-```
-git tag privacy-policy-v1.1.0
-git push origin privacy-policy-v1.1.0
-```
-
-Within a few minutes, the **Releases** page shows the new release with the document as a PDF attached and the changelog entry as notes. Releases of documents whose `status` is not `approved` are marked **Pre-release**. If it fails, the tag version probably does not match the document's `version`. Check the `release` run in the **Actions** tab, delete the tag and tag again.
+Never create a release or tag by hand. If no release appears when you expected one, open the **Actions** tab, check the `release` run on the merge commit, and tell the project lead. The log says why it was skipped.
 
 If the change requires users to be notified, tell the app team before it goes live.
 

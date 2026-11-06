@@ -17,7 +17,9 @@ Apply under Settings > Rules > Rulesets (or Settings > Branches) for `main`.
 ## Tags
 
 Add a tag ruleset for `privacy-policy-v*` and `terms-of-use-v*`: restrict
-creation to maintainers, block deletion and updates.
+creation, block deletion and updates. Tags are created by the `release`
+workflow, so the only bypass actor needed is the GitHub App (or user) behind
+`BOT_PUSH_TOKEN`. Nobody tags by hand.
 
 ## Repository settings
 
@@ -85,18 +87,35 @@ One-time setup:
 
 ## Releases with PDF (`release`)
 
-[release.yml](../.github/workflows/release.yml) runs when a tag
-`privacy-policy-v*` or `terms-of-use-v*` is pushed. It runs
-[release_info.py](../scripts/release_info.py), which releases every language file
-of that document whose front-matter `version` equals the tag version, and fails
-if none match. It builds a PDF per file (pandoc and weasyprint), puts the
-CHANGELOG entry in the release notes and marks the release as a pre-release unless
-the status is `approved`. It uses the default `GITHUB_TOKEN`, no extra secret.
+[release.yml](../.github/workflows/release.yml) runs on every push to `main`
+(that is, every merge). It first checks the commit belongs to a merged pull
+request (direct pushes publish nothing). Then
+[release_info.py](../scripts/release_info.py) compares each document with the
+previous `main` and releases it when all of these hold:
 
-The tag ruleset above matters here: anyone who can create a matching tag can
-publish a release, so restrict tag creation to maintainers. Also check
-Settings > Actions > General > Workflow permissions allows workflows to create
-releases (Read and write permissions).
+- the front-matter `version` changed (or the file is new),
+- `status` is `approved`, and `effective_date` and `last_reviewed` are set,
+- `CHANGELOG.md` has an entry for that version (otherwise the run fails),
+- the tag `privacy-policy-vX.Y.Z` / `terms-of-use-vX.Y.Z` does not exist yet.
+
+Drafts and in-review bumps are skipped silently. For each release the workflow
+builds a PDF per language file (pandoc and weasyprint), creates the tag on the
+merge commit and publishes the release with the CHANGELOG entry as notes.
+
+The "approved by every team" guarantee comes from the ruleset and the
+`team-approvals` check, which must pass before the merge. The release job does
+not re-check approvals, so keep both required.
+
+One-time setup:
+
+- Use the secret `BOT_PUSH_TOKEN` (same as `branch-automation`), with Contents:
+  write. Tags matching `privacy-policy-v*` and `terms-of-use-v*` are protected
+  by the tag ruleset, so **add the GitHub App (or the token's user) as a bypass
+  actor on the tag ruleset**, otherwise tag creation is refused.
+- Settings > Actions > General > Workflow permissions: Read and write.
+- Allow squash merge only, so one merge is one commit on `main`.
+- Recovery: a failed run can be re-run from the Actions tab. To redo a release,
+  delete the release and the tag, then re-run the job.
 
 ## Note
 
