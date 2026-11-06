@@ -14,6 +14,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Terms of Use (`term_of_use_EN.md`)
 
+### 0.0.2 - 2026-11-06
+
+- Merge branch 'main' into Test
+
 ### 0.0.1 - Unreleased
 
 - Placeholder document (title and draft banner only).
