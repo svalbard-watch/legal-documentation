@@ -16,10 +16,15 @@ Apply under Settings > Rules > Rulesets (or Settings > Branches) for `main`.
 
 ## Tags
 
-Add a tag ruleset for `privacy-policy-v*` and `terms-of-use-v*`: restrict
-creation, block deletion and updates. Tags are created by the `release`
-workflow, so the only bypass actor needed is the GitHub App (or user) behind
-`BOT_PUSH_TOKEN`. Nobody tags by hand.
+Add a tag ruleset for `privacy-policy-v*` and `terms-of-use-v*` that blocks
+deletion and updates, so a published version cannot be moved or removed.
+Nobody tags by hand: tags are created by the `release` workflow with the default
+`GITHUB_TOKEN`.
+
+Do not restrict tag **creation** unless "GitHub Actions" can be added to the
+ruleset's bypass list in your org. If it cannot, a creation restriction would
+also block the release workflow. Without that restriction, anyone with Write
+access can create such a tag by hand, but that does not publish a release.
 
 ## Repository settings
 
@@ -74,14 +79,17 @@ from the pushed branch.
 
 One-time setup:
 
-- Add the secret `BOT_PUSH_TOKEN`: a GitHub App token or fine-grained token
-  with Contents: write and Pull requests: write on this repository. The default
-  `GITHUB_TOKEN` is not enough: pushes and PRs it creates do not trigger the
-  other workflows, so the required checks would never run on the bot's commit.
-- The bot's commit changes the head commit, so it resets approvals. It runs
-  within a minute of the push, before reviewers are asked.
-- If the token belongs to a person, branch pushes by it are attributed to that
-  person. Prefer a GitHub App.
+- It uses the default `GITHUB_TOKEN`, no secret. Enable Settings > Actions >
+  General > Workflow permissions: **Read and write permissions** and **Allow
+  GitHub Actions to create and approve pull requests**.
+- **The checks do not start by themselves.** GitHub does not run other
+  workflows for commits or PRs created with the default token. The required
+  checks (`markdownlint`, `links`, `frontmatter`, `team-approvals`) therefore stay
+  "waiting" until someone starts them: **close and reopen the PR** (or push any
+  commit to the branch). This is the "approve the run" step, and the PR body
+  says so.
+- Do the close/reopen before asking for reviews. A new commit resets approvals.
+- The bot's commit "Add changelog entry" is authored by `github-actions[bot]`.
 - Changes to the workflow and scripts need `swprojectlead` approval (`.github/**`,
   `scripts/**`).
 
@@ -108,11 +116,12 @@ not re-check approvals, so keep both required.
 
 One-time setup:
 
-- Use the secret `BOT_PUSH_TOKEN` (same as `branch-automation`), with Contents:
-  write. Tags matching `privacy-policy-v*` and `terms-of-use-v*` are protected
-  by the tag ruleset, so **add the GitHub App (or the token's user) as a bypass
-  actor on the tag ruleset**, otherwise tag creation is refused.
-- Settings > Actions > General > Workflow permissions: Read and write.
+- It uses the default `GITHUB_TOKEN`, no secret (job permissions: contents
+  write, pull-requests read). Settings > Actions > General > Workflow
+  permissions must be Read and write.
+- See "Tags" above: do not block tag creation for the workflow.
+- The release and tag are created by the workflow, so they do not start other
+  workflows. Nothing else listens for them today.
 - Allow squash merge only, so one merge is one commit on `main`.
 - Recovery: a failed run can be re-run from the Actions tab. To redo a release,
   delete the release and the tag, then re-run the job.

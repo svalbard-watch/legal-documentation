@@ -18,6 +18,9 @@ permissions:
 jobs:
   changelog-and-pr:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       # Scripts come from main, never from the pushed branch, because this job
       # holds a token that can push. The branch is checked out separately.
@@ -30,7 +33,6 @@ jobs:
           ref: ${{ github.ref_name }}
           path: branch
           fetch-depth: 0
-          token: ${{ secrets.BOT_PUSH_TOKEN }}
 
       - name: Add changelog entry
         id: changelog
@@ -51,7 +53,7 @@ jobs:
       - name: Open pull request
         working-directory: branch
         env:
-          GH_TOKEN: ${{ secrets.BOT_PUSH_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BRANCH: ${{ github.ref_name }}
         run: |
           if [ "$(git rev-list --count origin/main..HEAD)" = "0" ]; then
@@ -82,6 +84,8 @@ jobs:
           - [ ] No personal data or confidential information in this PR
 
           Version bump and CHANGELOG entry are handled automatically.
+
+          > **Checks do not start by themselves on a PR opened by the automation.** A reviewer or the author must start them: close and reopen this PR (or push any commit to the branch).
           EOF
           sed -i 's/^          //' ../body.md
           gh pr create --base main --head "$BRANCH" \
