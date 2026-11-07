@@ -18,7 +18,7 @@ POLICY_FILES = ["privacy_policy_*.md", "terms_of_service_*.md", "CHANGELOG.md"]
 REQUIRED = {
     "unisdpo": POLICY_FILES,
     "unislegal": POLICY_FILES,
-    "swprojectlead": POLICY_FILES + [".github/**", "scripts/**"],
+    "swprojectlead": POLICY_FILES + [".github/**", "scripts/**", "*"],
 }
 
 API = "https://api.github.com"
