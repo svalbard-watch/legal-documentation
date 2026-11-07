@@ -1,6 +1,6 @@
 ---
-title: Terms of Use
-document: term_of_use
+title: Terms of Service
+document: terms_of_service
 language: en
 version: 0.0.2
 status: approved

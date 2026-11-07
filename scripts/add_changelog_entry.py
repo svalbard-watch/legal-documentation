@@ -11,7 +11,7 @@ import os
 import re
 import subprocess
 
-DOCS = sorted(glob.glob("privacy_policy_*.md") + glob.glob("term_of_use_*.md"))
+DOCS = sorted(glob.glob("privacy_policy_*.md") + glob.glob("terms_of_service_*.md"))
 CHANGELOG = "CHANGELOG.md"
 
 

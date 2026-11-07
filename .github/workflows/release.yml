@@ -2,7 +2,7 @@ name: release
 
 # On every merge to main: if a document's version was bumped and the document is
 # marked approved (status, effective_date, last_reviewed) with a changelog entry,
-# create the tag privacy-policy-vX.Y.Z / terms-of-use-vX.Y.Z and a GitHub Release
+# create the tag privacy-policy-vX.Y.Z / terms-of-service-vX.Y.Z and a GitHub Release
 # with the document as PDF. Drafts and in-review bumps publish nothing.
 
 on:

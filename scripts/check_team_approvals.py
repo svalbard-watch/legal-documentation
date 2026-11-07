@@ -12,7 +12,7 @@ import sys
 import urllib.error
 import urllib.request
 
-POLICY_FILES = ["privacy_policy_*.md", "term_of_use_*.md", "CHANGELOG.md"]
+POLICY_FILES = ["privacy_policy_*.md", "terms_of_service_*.md", "CHANGELOG.md"]
 
 # team slug -> file patterns that team must review
 REQUIRED = {

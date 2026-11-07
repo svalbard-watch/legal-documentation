@@ -10,7 +10,7 @@ You do not need Git or any tool installed. Everything below is done in the brows
 1. Go to the **Issues** tab and click **New issue**.
 2. Choose the form that matches your change:
    - **Data processing change**: new or changed data, purpose, recipient, retention or transfer.
-   - **Terms of use change**: a change to a clause in the Terms of Use.
+   - **Terms of service change**: a change to a clause in the Terms of Service.
 3. Fill in the form. Write "TBD" if you do not know a legal basis, the DPO will assess it. Tick the confirmation box.
 4. Click **Create**. Note the issue number (for example `#12`).
 
@@ -72,7 +72,7 @@ Nothing to do. Merging publishes the release by itself, when the merged change s
 - `CHANGELOG.md` has an entry for that version (added automatically),
 - the change came through a merged pull request, which needs approval from all three teams.
 
-Within a few minutes, the **Releases** page shows a release named `privacy-policy-vX.Y.Z` or `terms-of-use-vX.Y.Z`, with the document as a PDF and the changelog entry as notes. The tag is created for you.
+Within a few minutes, the **Releases** page shows a release named `privacy-policy-vX.Y.Z` or `terms-of-service-vX.Y.Z`, with the document as a PDF and the changelog entry as notes. The tag is created for you.
 
 If the change is still `draft` or `in-review`, nothing is published. Publish later with a new PR that bumps the version again and sets `status: approved`.
 
