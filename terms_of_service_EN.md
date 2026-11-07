@@ -44,7 +44,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 1.3 You accept these Terms when you tick the confirmation box shown the first time you open the Service, or when you otherwise use the Service. If you do not accept them, do not use the Service.
 
-1.4 How the Service handles personal data is described in a separate [Privacy Policy](PRIVACY_POLICY.md). The Privacy Policy is not part of these Terms, but you should read it.
+1.4 How the Service handles personal data is described in a separate [Privacy Policy](privacy_policy_EN.md). The Privacy Policy is not part of these Terms, but you should read it.
 
 ## 2. Open-source software and the hosted Service
 
@@ -141,7 +141,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 9.1 These Terms are governed by **Norwegian law**. Under the Svalbard Act § 2, Norwegian private law applies in Svalbard.
 
-9.2 Please contact UNIS first at contact@unis.no so that a dispute can be settled amicably. If no settlement is reached, the dispute goes to the ordinary Norwegian courts. The agreed venue is **Nord-Troms og Senja tingrett** [VERIFY the court that currently has jurisdiction for Svalbard]. A user who is a consumer may also use the venue that mandatory law gives them.
+9.2 Please contact UNIS first at <contact@unis.no> so that a dispute can be settled amicably. If no settlement is reached, the dispute goes to the ordinary Norwegian courts. The agreed venue is **Nord-Troms og Senja tingrett** [VERIFY the court that currently has jurisdiction for Svalbard]. A user who is a consumer may also use the venue that mandatory law gives them.
 
 9.3 If any provision of these Terms is found invalid, the remaining provisions still apply.
 
@@ -150,7 +150,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 Universitetssenteret på Svalbard AS (UNIS)
 [DEPARTMENT / Arctic Safety Centre]
 P.O. Box 156, 9171 Longyearbyen, Norway
-Email: contact@unis.no
+Email: <contact@unis.no>
 Bug reports and feature requests: <https://github.com/svalbard-watch/SWI/issues>
 
 ---
