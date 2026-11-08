@@ -3,22 +3,22 @@ title: Terms of Service
 document: terms_of_service
 language: en
 version: 0.0.2
-status: approved
-effective_date: 01/01/1900
-last_reviewed: 01/01/1990
+status: draft
+effective_date: null
+last_reviewed: null
 ---
 
 > **DRAFT: placeholder text, not legally binding.**
 
 # Terms of Service
 
-> **DRAFT — not in force.** Prepared for legal review. Text in `[SQUARE BRACKETS]` is a placeholder to complete. Notes marked **Reviewer note** are for the legal reviewer and must be removed before publication.
+> **DRAFT — not in force.** Prepared for legal review. Text in `[SQUARE BRACKETS]` is a placeholder to complete.
 
 | | |
 |---|---|
 | **Service** | Svalbard Watch (also published as *Svalbard Weather Information*, "SWI"), available at [PRODUCTION URL] |
 | **Service provider** | Universitetssenteret på Svalbard AS (The University Centre in Svalbard, "UNIS"), org. no. 985 204 454, P.O. Box 156, 9171 Longyearbyen, Norway |
-| **Contact** | [CONTACT EMAIL] · bug reports: <https://github.com/svalbard-watch/SWI/issues> |
+| **Contact** | post@unis.no · bug reports: <https://github.com/svalbard-watch/SWI/issues> |
 
 ---
 
@@ -54,7 +54,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 2.3 **Contributors.** The contributors to the source code are not parties to these Terms, and they do not provide the Service to you. As far as the law allows, contributors are not liable for the operation of the Service or for the data it shows (see also Articles 7 and 8 of the EUPL-1.2).
 
-2.4 **Other instances.** Anyone may run their own copy of the software. UNIS is not responsible for instances that UNIS does not operate. If you run your own instance, you must not present it as the official UNIS Service, and you must not use the UNIS name or logo in a way that suggests UNIS endorses it. [**Reviewer note:** check whether "Svalbard Watch" or the SWI logo should be protected as a name or trademark, and whether a short brand-use policy is needed.]
+2.4 **Other instances.** Anyone may run their own copy of the software. UNIS is not responsible for instances that UNIS does not operate. If you run your own instance, you must not present it as the official UNIS Service, and you must not use the UNIS name or logo in a way that suggests UNIS endorses it.
 
 ## 3. Third-party data and attribution
 
@@ -104,7 +104,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 5.3 You are responsible for having the right to import any GPS data or other files you load into the Service.
 
-5.4 To work in the field, the Service may keep copies of maps and data on your device. Data kept this way can be out of date. Check the time stamp shown with the data.
+5.4 Your browser may keep copies of maps and data on your device, for example in its normal cache. Data kept this way can be out of date. Check the time stamp shown with the data.
 
 ## 6. Availability and changes to the Service
 
@@ -125,7 +125,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 3. decisions made, or trips undertaken, based on information from the Service;
 4. losing Your Content stored on your device.
 
-7.3 Nothing in these Terms limits or excludes liability that cannot be limited or excluded under mandatory Norwegian law, including liability for damage caused **intentionally or through gross negligence**. [**Reviewer note:** assess this clause against the Contracts Act § 36 (avtaleloven), the Damages Act (skadeserstatningsloven) and the consumer protection rules that may apply to non-professional users, and how it interacts with UNIS's position as a state-owned company. Also assess whether liability for personal injury needs separate treatment.]
+7.3 Nothing in these Terms limits or excludes liability that cannot be limited or excluded under mandatory Norwegian law, including liability for damage caused **intentionally or through gross negligence**.
 
 7.4 Professional users (section "Read this first") accept that the Service is not a professional tool and that UNIS has no liability to them or to their clients beyond what section 7.3 requires.
 
@@ -141,7 +141,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 9.1 These Terms are governed by **Norwegian law**. Under the Svalbard Act § 2, Norwegian private law applies in Svalbard.
 
-9.2 Please contact UNIS first at <contact@unis.no> so that a dispute can be settled amicably. If no settlement is reached, the dispute goes to the ordinary Norwegian courts. The agreed venue is **Nord-Troms og Senja tingrett** [VERIFY the court that currently has jurisdiction for Svalbard]. A user who is a consumer may also use the venue that mandatory law gives them.
+9.2 Please contact UNIS first at <post@unis.no> so that a dispute can be settled amicably. If no settlement is reached, the dispute goes to the ordinary Norwegian courts. The agreed venue is **Nord-Troms og Senja tingrett** [VERIFY the court that currently has jurisdiction for Svalbard]. A user who is a consumer may also use the venue that mandatory law gives them.
 
 9.3 If any provision of these Terms is found invalid, the remaining provisions still apply.
 
@@ -150,15 +150,5 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 Universitetssenteret på Svalbard AS (UNIS)
 [DEPARTMENT / Arctic Safety Centre]
 P.O. Box 156, 9171 Longyearbyen, Norway
-Email: <contact@unis.no>
+Email: <post@unis.no>
 Bug reports and feature requests: <https://github.com/svalbard-watch/SWI/issues>
-
----
-
-## Notes for the legal reviewer (remove before publication)
-
-1. **Legal framework considered:** Svalbard Act (svalbardloven) § 2; Contracts Act (avtaleloven) § 36; Damages Act (skadeserstatningsloven); E-commerce Act (e-handelsloven) §§ 7–8 (information duties: name, geographic address, email, organisation number — included in the header and section 10); Electronic Communications Act (ekomloven) § 3-15 (cookies, in force 1 January 2025 — see the Privacy Policy); GDPR / Personal Data Act through FOR-2018-06-15-876 for Svalbard; EUPL-1.2 for the software. The Consumer Purchases Act and the Cancellation Act (angrerettloven) are assumed not to apply because the Service is free and nothing is sold.
-2. **Acceptance mechanism:** the application shows a mandatory checkbox at first use (onboarding "terms" step) and records the accepted terms version in the browser's localStorage (`termsVersion`). Raising `TERMS_VERSION` in `swi-frontend/app/lib/onboarding.ts` asks users to accept again. The short in-app summary (`onboarding.terms.*` and `about.home.disclaimer.*` in `swi-frontend/i18n/locales/*.json`) must be aligned with the final text.
-3. **Status of UNIS:** UNIS is a state-owned limited company (statlig aksjeselskap) under the Ministry of Education and Research. Check whether this affects the liability wording, and whether public-sector duties apply, for example the accessibility statement (tilgjengelighetserklæring) under the regulation on universal design of ICT (forskrift om universell utforming av IKT-løsninger). If they apply, link the statement from the Service.
-4. **Data Provider licences** in section 3.2 are marked [VERIFY]. Confirm each one, in particular the **Esri World Imagery** terms (not an open licence) and the **Holfuy** API terms, both of which may restrict use by an institution.
-5. **Language:** the Terms are in English only. Consider whether a Norwegian version is needed for Norwegian users or for enforceability.
