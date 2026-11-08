@@ -113,7 +113,7 @@ Many map layers are **not** served from our servers. Your browser fetches them d
 | Norwegian Environment Agency (kart2.miljodirektoratet.no) | Motor traffic rules, bird cliff restrictions, landing sites | Norway |
 | Esri, Inc. (services.arcgisonline.com) | World Imagery satellite basemap | **USA** |
 | Zenodo, operated by CERN (zenodo.org) | Photosphere (360°) images from Svalbox | Switzerland (CERN) [VERIFY the storage location] |
-| The Living Ice Project (static.livingiceproject.com) | Photosphere (360°) images from the Living Ice Project | [VERIFY] |
+| The Living Ice Project (static.livingiceproject.com) | Photosphere (360°) images from the Living Ice Project | Norway |
 | GitHub, Inc. (avatars.githubusercontent.com) | Contributor avatars in the *About* tab | **USA** |
 
 Layers such as the sea-ice chart, the avalanche forecast, weather observations, weather forecasts, elevation and the photosphere descriptions (metadata) are processed or cached by UNIS and served from our own servers. The *About* tab data (list of contributors, references and version information) and the legal documents are published on GitHub, but fetched and cached by our servers, so GitHub receives requests from our servers only, never your IP address. For all of these, the original provider does not receive your IP address. The photosphere images themselves are not served by UNIS: they are loaded directly from the hosts listed above.
@@ -128,7 +128,7 @@ We do not sell or rent personal data. Apart from the processors in section 4 and
 
 UNIS stores and processes the data it controls inside the EEA (Finland). Transfers outside the EEA happen only:
 
-- when your browser loads resources directly from providers in the USA (section 5): the Esri basemap and the contributor avatars hosted by GitHub (and, depending on the hosts used, the Living Ice Project images).
+- when your browser loads resources directly from providers in the USA (section 5): the Esri basemap and the contributor avatars hosted by GitHub.
 
 ## 8. Your rights
 
