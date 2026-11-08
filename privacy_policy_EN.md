@@ -112,7 +112,7 @@ Many map layers are **not** served from our servers. Your browser fetches them d
 | NVE / Varsom (gis3.nve.no, varsom.no) | Slope steepness and run-out maps; avalanche danger icons | Norway |
 | Norwegian Environment Agency (kart2.miljodirektoratet.no) | Motor traffic rules, bird cliff restrictions, landing sites | Norway |
 | Esri, Inc. (services.arcgisonline.com) | World Imagery satellite basemap | **USA** |
-| Zenodo, operated by CERN (zenodo.org) | Photosphere (360°) images from Svalbox | Switzerland (CERN) [VERIFY the storage location] |
+| Zenodo, operated by CERN (zenodo.org) | Photosphere (360°) images from Svalbox | Switzerland (CERN) |
 | The Living Ice Project (static.livingiceproject.com) | Photosphere (360°) images from the Living Ice Project | Norway |
 | GitHub, Inc. (avatars.githubusercontent.com) | Contributor avatars in the *About* tab | **USA** |
 
@@ -128,7 +128,7 @@ We do not sell or rent personal data. Apart from the processors in section 4 and
 
 UNIS stores and processes the data it controls inside the EEA (Finland). Transfers outside the EEA happen only:
 
-- when your browser loads resources directly from providers in the USA (section 5): the Esri basemap and the contributor avatars hosted by GitHub.
+- when your browser loads resources directly from providers in the USA (section 5): the Esri basemap and the contributor avatars hosted by GitHub (USA), and the photosphere images hosted by Zenodo at CERN (Switzerland, a country the European Commission recognises as providing an adequate level of data protection).
 
 ## 8. Your rights
 
