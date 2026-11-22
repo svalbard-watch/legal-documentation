@@ -64,17 +64,17 @@ The Service does **not** use your device's GPS or location services.
 
 ### 3.3 Usage statistics
 
-We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (section 4). It counts page views, the pages visited, the referring website, the browser and operating system type, the screen size category and the country (derived from the IP address).
+We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (section 4). It counts page views, the pages visited, the referring website, the browser and operating system type, the device/screen size category, and the country (derived from the IP address).
 
 - No cookies are set, and nothing is stored on or read from your device for statistics.
-- The IP address is not stored. It is hashed together with the browser type and a rotating salt to give a one-way identifier, so the same visitor is not counted twice in a short period. [PERIOD AFTER WHICH THE SALT ROTATES.] We cannot recognise you across longer periods or across websites.
-- The statistics are used only in aggregate, to understand how the Service is used and to improve it.
+- The IP address is not stored. It is hashed together with your browser details and a cryptographic salt to create a temporary, one-way session identifier so repeated visits within the same period are not counted twice. The salt rotates automatically every month, meaning we cannot recognise you across different months or across other websites.
+- The statistics are collected and used only in aggregate to understand how the Service is used and to improve it.
 
 | | |
 |---|---|
-| **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in measuring and improving the Service with as little intrusion as possible |
-| **Retention** | Aggregated statistics are kept [for as long as the Service runs / N months] |
-| **Opt-out** | [Describe, e.g. the tool respects the browser's "Do Not Track" setting / a toggle in Settings] |
+| **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in measuring and improving the Service with minimal privacy impact |
+| **Retention** | Aggregated, non-identifying statistics are retained for as long as the Service operates; temporary session identifiers become permanently unlinkable once the salt rotates monthly. |
+| **Opt-out** | You can opt out at any time by enabling **Do Not Track (DNT)** in your browser settings |
 
 ### 3.4 Data stored in your browser
 
