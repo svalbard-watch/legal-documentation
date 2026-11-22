@@ -34,7 +34,7 @@ last_reviewed: null
 
 ## 2. Who is responsible
 
-UNIS is the controller for the processing described in this policy. UNIS operates the Service through [the Arctic Safety Centre / DEPARTMENT].
+UNIS is the controller for the processing described in this policy. UNIS operates the Service through the Arctic Geophysics Department (AGF).
 
 The software behind the Service is open source, and volunteer contributors develop it. Contributors do **not** have access to the personal data processed by the Service, unless they also work for UNIS as operators of the Service and are bound by confidentiality.
 
@@ -47,9 +47,9 @@ The General Data Protection Regulation (GDPR) and the Norwegian Personal Data Ac
 | | |
 |---|---|
 | **Data** | IP address, date and time, the requested address (URL, which can include map coordinates or a station ID), HTTP status, data volume, browser type (user agent), referring page |
-| **Purpose** | Delivering the Service; keeping it secure and stable (detecting abuse, overload and attacks); troubleshooting |
+| **Purpose** | Delivering the Service; keeping it secure and stable (detecting abuse, overload, and attacks); troubleshooting and post-breach security analysis |
 | **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in running a secure and functioning service |
-| **Retention** | [N] days, then deleted [or anonymised] |
+| **Retention** | Up to 6 months for troubleshooting and post-breach security analysis, after which the logs are automatically deleted |
 
 ### 3.2 Location requests (coordinates)
 
