@@ -42,6 +42,8 @@ The software behind the Service is open source, and volunteer contributors devel
 
 The General Data Protection Regulation (GDPR) and the Norwegian Personal Data Act (personopplysningsloven) apply to Svalbard through the regulation FOR-2018-06-15-876.
 
+The Norwegian Electronic Communications Act (ekomloven) § 3-15 also applies. It covers both storing information on your device and reading information from it, whether or not cookies are used. Without your consent, this is allowed only when it is strictly necessary to provide a service you have asked for. Section 3.3 (usage statistics) and section 3.4 (data stored in your browser) explain what the Service reads from or stores on your device.
+
 ### 3.1 Technical server logs
 
 | | |
