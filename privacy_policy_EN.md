@@ -136,7 +136,7 @@ Under the GDPR you have the right to request **access** to, **correction** of, a
 
 Because the Service has no accounts and does not store identifiers, we will usually be unable to link log entries or statistics to you (GDPR Art. 11). If you can give us extra information that lets us find your data, for example your IP address and the time you used the Service, we will do our best to help.
 
-To exercise your rights, contact post@unis.no or UNIS's Data Protection Officer, Ragnhild Utne, at [DPO EMAIL]. We will answer within one month.
+To exercise your rights, contact post@unis.no or UNIS's Data Protection Officer, Ragnhild Utne, at ragnhildu@unis.no. We will respond to your request within one month of receipt. If an extension is necessary under GDPR Art. 12(3), we will inform you within that period and explain the reasons for the extension.
 
 You may complain to the Norwegian Data Protection Authority, **Datatilsynet** (<https://www.datatilsynet.no>), but we would appreciate the chance to resolve your concern first.
 
