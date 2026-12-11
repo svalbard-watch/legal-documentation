@@ -66,23 +66,33 @@ The Service does **not** use your device's GPS or location services.
 
 ### 3.3 Usage statistics
 
-We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (section 4). It counts page views, the pages visited, the referring website, the browser and operating system type, the device/screen size category, and the country (derived from the IP address).
+We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (section 4). We use it to understand how the Service is used, to learn which devices it is used on, and to find bugs.
 
-- No cookies are set, and nothing is stored on or read from your device for statistics.
-- The IP address is not stored. It is hashed together with your browser details and a cryptographic salt to create a temporary, one-way session identifier so repeated visits within the same period are not counted twice. The salt rotates automatically every month, meaning we cannot recognise you across different months or across other websites.
-- The statistics are collected and used only in aggregate to understand how the Service is used and to improve it.
+**What is collected for each visit:**
+
+- the parts of the Service you open (for example the map, the layer list or a weather station page), recorded as section names, never as full addresses with search parameters;
+- the referring website (its domain only);
+- the browser, operating system and device type, taken from the standard information every browser sends with a request (the user agent);
+- the screen-size category, your browser language, and the language, theme and version of the app;
+- the country, derived from your IP address;
+- coarse usage events, such as the zoom-level range, the named map region (for example Longyearbyen), the public ID of a weather station, or the size range of an imported file. We never record coordinates, place names, search text, routes or file contents;
+- page-performance measurements (how fast the page loads and responds) and the type of any error, so that we can find and fix bugs.
+
+**What the statistics script does on your device.** To collect the screen size, the browser language and the performance measurements, the statistics script reads this information from your device (ekomloven § 3-15, see section 3). It reads nothing else, stores nothing on your device and sets no cookies.
+
+**Visit records.** Your IP address is not stored. It is combined with your browser details and a secret value (a salt) into a one-way code that groups the page views of one visit, so that repeated page views are not counted twice. The salt changes every month, so visits in different months cannot be linked to each other, and the code cannot be used to recognise you on other websites. Umami stores each visit as a record under that code, together with the events of the visit. Because such a record could in principle relate to one person, we treat it as personal data.
 
 | | |
 |---|---|
-| **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in measuring and improving the Service with minimal privacy impact |
-| **Retention** | Aggregated, non-identifying statistics are retained for as long as the Service operates; temporary session identifiers become permanently unlinkable once the salt rotates monthly. |
-| **Opt-out** | You can opt out at any time by enabling **Do Not Track (DNT)** in your browser settings |
+| **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in understanding how the Service is used and in finding bugs, with minimal privacy impact. Reading information from your device is limited to the items listed above. |
+| **Retention** | Visit and event records are deleted automatically after 13 months. Only aggregated figures that cannot be linked to a visit (for example monthly visit counts per device type) may be kept longer. |
+| **Opt-out** | You can opt out at any time: turn on **Do Not Track** or **Global Privacy Control** in your browser, or turn off **Share usage statistics** in the Service's settings. When you opt out, the statistics script is not loaded at all. |
 
 ### 3.4 Data stored in your browser
 
 To work, including in the field without a network connection, the Service stores the following **on your device** using the browser's `localStorage` and `IndexedDB`:
 
-- your settings (language, theme, units, selected and ordered map layers, panel positions);
+- your settings (language, theme, units, selected and ordered map layers, panel positions, and whether you share usage statistics);
 - which version of the Terms of Service you accepted and whether you finished the introduction tour;
 - routes, areas and pins you draw, trip plans and GPS tracks you import (for example from a Garmin device);
 - copies of maps and data kept by your browser's normal cache.
@@ -136,7 +146,7 @@ UNIS stores and processes the data it controls inside the EEA (Finland). Transfe
 
 Under the GDPR you have the right to request **access** to, **correction** of, and **erasure** of your personal data, to **restrict** processing, and to **object** to processing based on legitimate interest (Art. 15–18 and 21).
 
-Because the Service has no accounts and does not store identifiers, we will usually be unable to link log entries or statistics to you (GDPR Art. 11). If you can give us extra information that lets us find your data, for example your IP address and the time you used the Service, we will do our best to help.
+Because the Service has no accounts and the statistics do not store your IP address, we will usually be unable to link log entries or statistics to you (GDPR Art. 11). If you can give us extra information that lets us find your data, for example your IP address and the time you used the Service, we will do our best to help.
 
 To exercise your rights, contact post@unis.no or UNIS's Data Protection Officer, Ragnhild Utne, at ragnhildu@unis.no. We will respond to your request within one month of receipt. If an extension is necessary under GDPR Art. 12(3), we will inform you within that period and explain the reasons for the extension.
 
