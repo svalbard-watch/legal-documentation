@@ -19,7 +19,7 @@ last_reviewed: null
 | **Service** | Svalbard Watch ("SWI"), at [PRODUCTION URL] |
 | **Controller** | Universitetssenteret på Svalbard AS (UNIS), org. no. 985 204 454, P.O. Box 156, 9171 Longyearbyen, Norway |
 | **Contact** | post@unis.no |
-| **Data Protection Officer** | Ragnhild Utne, UNIS DPO / GDPR officer, [DPO EMAIL] |
+| **Data Protection Officer** | Ragnhild Utne, UNIS DPO / GDPR officer, ragnhildu@unis.no |
 
 ---
 
