@@ -28,6 +28,7 @@ last_reviewed: null
 - Svalbard Watch has **no user accounts**. We do not ask for your name, email address or any other details about you.
 - Your settings, drawn routes, pins and imported GPS tracks are **stored only in your browser**, on your device. They are not sent to us.
 - Our servers keep **technical logs**, including IP addresses, to run and protect the Service.
+- During an attack, or ahead of an expected peak in traffic, we may route traffic through **Cloudflare** (USA) for a limited time to keep the Service available (see sections 4 and 7).
 - We use **privacy-friendly, cookie-free statistics** ([Umami](https://umami.is), hosted by UNIS) to count visits. These statistics are not used to identify individual users or for advertising.
 - Some map layers and contributor avatars are loaded by your browser **directly from the original provider**. Those providers receive your IP address (see section 5). The project information and legal documents shown in the Service are fetched by our servers, so GitHub does not see your IP address.
 - We do not sell your data, use it for advertising, or build profiles of you.
@@ -113,7 +114,10 @@ Bug reports and feature requests are handled on **GitHub** (<https://github.com/
 
 | Processor | Role | Location | Safeguards |
 |---|---|---|---|
-| Hetzner Online GmbH (Germany) | Cloud servers that host the Service, including the logs and statistics. Traffic reaches our servers directly, through our own reverse proxy (Traefik); we use no CDN or other intermediary | Data centre in **Finland** (EU/EEA) | Data processing agreement under GDPR Art. 28 |
+| Hetzner Online GmbH (Germany) | Cloud servers that host the Service, including the logs and statistics, with automatic network-level protection against denial-of-service (DDoS) attacks. In normal operation, traffic reaches our servers directly, through our own reverse proxy (Traefik), with no CDN or other intermediary | Data centre in **Finland** (EU/EEA) | Data processing agreement under GDPR Art. 28 |
+| Cloudflare, Inc. (USA), **temporary use only** | Protection against attacks and traffic peaks (reverse proxy, content delivery network, DDoS protection, basic web application firewall). Not used in normal operation, see below | Worldwide network; company in the **USA** | Data processing agreement under GDPR Art. 28; EU–US Data Privacy Framework; Standard Contractual Clauses in the agreement as a fallback |
+
+**Cloudflare, temporary use only.** Cloudflare is not used in normal operation. We may switch it on when an attack or abnormal traffic threatens the availability of the Service, or ahead of an expected peak in load (for example a major release, a workshop or an event), and we switch it off when it is no longer needed. While it is on, all traffic to the Service passes through Cloudflare. Cloudflare decrypts the connection (TLS) and processes your IP address, the request metadata listed in section 3.1, and the content of your requests, for example the coordinates in a location request (section 3.2). Cloudflare keeps this data for its own retention periods, and on the plan we use, the processing can take place in any Cloudflare data centre worldwide. We do not turn on Cloudflare's optional features, such as its web analytics. The legal basis is GDPR Art. 6(1)(f): our legitimate interest in keeping the Service available and secure (see also GDPR Art. 32).
 
 ## 5. Map layers loaded directly from data providers
 
@@ -140,9 +144,10 @@ We do not sell or rent personal data. Apart from the processors in section 4 and
 
 ## 7. Transfers outside the EEA
 
-UNIS stores and processes the data it controls inside the EEA (Finland). Transfers outside the EEA happen only:
+In normal operation, UNIS stores and processes the data it controls inside the EEA (Finland). Transfers outside the EEA happen only:
 
-- when your browser loads resources directly from providers in the USA (section 5): the Esri basemap and the contributor avatars hosted by GitHub (USA), and the photosphere images hosted by Zenodo at CERN (Switzerland, a country the European Commission recognises as providing an adequate level of data protection).
+- when your browser loads resources directly from providers in the USA (section 5): the Esri basemap and the contributor avatars hosted by GitHub (USA), and the photosphere images hosted by Zenodo at CERN (Switzerland, a country the European Commission recognises as providing an adequate level of data protection);
+- while Cloudflare is switched on for a limited time (section 4): your requests are then processed by Cloudflare, Inc. (USA) under the EU–US Data Privacy Framework, with the Standard Contractual Clauses in Cloudflare's data processing agreement as a fallback.
 
 ## 8. Your rights
 
@@ -156,7 +161,7 @@ You may complain to the Norwegian Data Protection Authority, **Datatilsynet** (<
 
 ## 9. Security
 
-The Service is served only over encrypted connections (HTTPS). Access to servers and logs is limited to authorised UNIS operators. The software is open source and can be reviewed publicly. Security issues can be reported to [SECURITY CONTACT EMAIL].
+The Service is served only over encrypted connections (HTTPS). Only the ports the Service needs are open to the internet, and plain HTTP only redirects to HTTPS. Our hosting provider filters denial-of-service (DDoS) attacks at network level, and our reverse proxy limits the number of requests per IP address. During attacks or expected traffic peaks, we may also use Cloudflare's protection (section 4). Administration interfaces are protected by strong passwords and two-factor authentication. Access to servers and logs is limited to authorised UNIS operators. The software is open source and can be reviewed publicly. Security issues can be reported to [SECURITY CONTACT EMAIL].
 
 ## 10. Children
 
@@ -164,4 +169,4 @@ The Service is not aimed at children, and we do not knowingly collect informatio
 
 ## 11. Changes to this policy
 
-We will update this policy when the Service or its processing changes, for example if a CDN, a new processor or a new data provider is added. The version and effective date are shown at the top. Earlier versions are available at [LINK TO VERSION HISTORY].
+We will update this policy when the Service or its processing changes, for example if a new processor or a new data provider is added. Before we add any other external security or content delivery service, or other traffic filtering that processes your data differently, we will update this policy. The version and effective date are shown at the top. Earlier versions are available at [LINK TO VERSION HISTORY].
