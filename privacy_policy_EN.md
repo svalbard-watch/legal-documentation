@@ -49,9 +49,11 @@ The Norwegian Electronic Communications Act (ekomloven) § 3-15 also applies. It
 | | |
 |---|---|
 | **Data** | IP address, date and time, the requested address (URL, which can include map coordinates or a station ID), HTTP status, data volume, browser type (user agent), referring page |
-| **Purpose** | Delivering the Service; keeping it secure and stable (detecting abuse, overload, and attacks); troubleshooting and post-breach security analysis |
+| **Purpose** | Delivering the Service; keeping it secure and stable (detecting abuse, overload, and attacks, and limiting the number of requests per IP address); troubleshooting and post-breach security analysis |
 | **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in running a secure and functioning service |
-| **Retention** | Up to 6 months for troubleshooting and post-breach security analysis, after which the logs are automatically deleted |
+| **Retention** | At most 30 days, after which the logs are automatically deleted. This applies to the logs of our reverse proxy and of the services behind it. |
+
+To limit abusive traffic, our reverse proxy counts the requests from each IP address. These counters are kept in memory for a few seconds only and are not stored.
 
 ### 3.2 Location requests (coordinates)
 
