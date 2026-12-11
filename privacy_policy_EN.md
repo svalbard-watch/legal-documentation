@@ -28,7 +28,7 @@ last_reviewed: null
 - Svalbard Watch has **no user accounts**. We do not ask for your name, email address or any other details about you.
 - Your settings, drawn routes, pins and imported GPS tracks are **stored only in your browser**, on your device. They are not sent to us.
 - Our servers keep **technical logs**, including IP addresses, to run and protect the Service.
-- We use **privacy-friendly, cookie-free statistics** ([Umami](https://umami.is), hosted by UNIS) to count visits. These statistics do not identify you and are not used for advertising.
+- We use **privacy-friendly, cookie-free statistics** ([Umami](https://umami.is), hosted by UNIS) to count visits. These statistics are not used to identify individual users or for advertising.
 - Some map layers and contributor avatars are loaded by your browser **directly from the original provider**. Those providers receive your IP address (see section 5). The project information and legal documents shown in the Service are fetched by our servers, so GitHub does not see your IP address.
 - We do not sell your data, use it for advertising, or build profiles of you.
 
