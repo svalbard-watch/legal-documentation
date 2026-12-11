@@ -8,6 +8,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Privacy Policy (`privacy_policy_EN.md`)
 
+### 0.0.2 - 2026-12-11
+
+- Privacy policy 0.0.2: address the DPO review (ekomloven § 3-15, statistics, log retention, Cloudflare)
+
 ### 0.0.1 - Unreleased
 
 - Placeholder document (title and draft banner only).
