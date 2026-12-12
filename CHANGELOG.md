@@ -8,6 +8,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Privacy Policy (`privacy_policy_EN.md`)
 
+### 0.0.4 - 2026-12-12
+
+- Statistics older than 13 months are anonymised by mixing records (section 3.3)
+
 ### 0.0.3 - 2026-12-12
 
 - Privacy policy 0.0.3: describe the Varsom Regobs observations loaded from api.regobs.no
