@@ -2,10 +2,10 @@
 title: Privacy Policy
 document: privacy_policy
 language: en
-version: 0.0.3
+version: 0.0.4
 status: draft
 effective_date: null
-last_reviewed: 2026-12-11
+last_reviewed: 2026-12-12
 ---
 
 > **DRAFT: placeholder text, not legally binding.**
@@ -88,7 +88,7 @@ We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (
 | | |
 |---|---|
 | **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in understanding how the Service is used and in finding bugs, with minimal privacy impact. Reading information from your device is limited to the items listed above. |
-| **Retention** | Visit and event records are deleted automatically after 13 months. Only aggregated figures that cannot be linked to a visit (for example monthly visit counts per device type) may be kept longer. |
+| **Retention** | After 13 months at the latest, visit records are automatically anonymised. The codes that group them are replaced by random values, other details are deleted, and the remaining values (page, referring website, browser, operating system, device type and country) are mixed between records of the same month, so that a record no longer describes any real visit. Overall totals stay correct and are kept to compare use over the years. |
 | **Opt-out** | You can opt out at any time: turn on **Do Not Track** or **Global Privacy Control** in your browser, or turn off **Share usage statistics** in the Service's settings. When you opt out, the statistics script is not loaded at all. |
 
 ### 3.4 Data stored in your browser
