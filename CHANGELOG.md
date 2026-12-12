@@ -24,7 +24,8 @@ typos and formatting. Each document is versioned independently and tagged
 
 ### 0.0.3 - 2026-12-12
 
-- Terms of service 0.0.3: add the Varsom Regobs observations and the NLOD licence for NVE data
+- Add the Varsom Regobs observations and the NLOD licence for NVE data
+- State the licence of each data provider, explain that data can only be reused under the provider's licence, and describe the layers we have changed
 
 ### 0.0.2 - 2026-11-06
 

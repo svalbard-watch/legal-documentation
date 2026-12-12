@@ -28,7 +28,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 - **Data can be wrong, incomplete, out of date or unavailable.** Forecasts are model output. Weather observations come from automatic stations that can fail or report wrong values. Snow and landslide observations from Varsom Regobs are reported by people and can be wrong or incomplete. Ice charts and avalanche warnings are only correct as of the time they were issued. What Svalbard Watch shows can be delayed compared with the original source, or can differ from it.
 - **Always check the official sources before you decide anything**, including the avalanche warnings on [Varsom.no](https://www.varsom.no), the official forecasts and warnings from the Norwegian Meteorological Institute ([yr.no](https://www.yr.no) / [met.no](https://www.met.no)), the ice charts from the Norwegian Ice Service, and the information and rules published by the [Governor of Svalbard (Sysselmesteren)](https://www.sysselmesteren.no).
-- **Not for navigation.** Nautical charts, topographic maps, satellite images and route tools in Svalbard Watch must not be used for navigation at sea or on land.
+- **Not for navigation.** Nautical charts, topographic maps, satellite images and route tools in Svalbard Watch must not be used for navigation at sea or on land. Maps do not always match the terrain.
 - **Regulations shown are for information only.** The layers on motor traffic, protected areas, landing sites and other regulations may be incomplete or out of date. The legally binding rules are those adopted by the Norwegian authorities and published by Sysselmesteren, the Norwegian Environment Agency and Lovdata.
 - **Travel in Svalbard is dangerous.** The risks include avalanches, unstable sea ice and fjord ice, sudden weather changes, cold, crevasses and polar bears. You are responsible for meeting every legal requirement that applies to your trip (for example registration, notification, insurance, and protection against polar bears) and for having the right skills, equipment and safety plan.
 - **UNIS students, staff and guests** must follow UNIS's own field safety rules and the instructions given by UNIS. Those rules always come before anything shown in Svalbard Watch.
@@ -64,21 +64,28 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 | Data Provider | Data | Licence / terms |
 |---|---|---|
-| Norwegian Polar Institute (NPI) | Topographic map, orthophotos, geology, nature reserves, traffic regulations, place names, terrain model (elevation) | [VERIFY — normally CC BY 4.0] |
-| Norwegian Meteorological Institute (MET Norway) | Weather observations (Frost API, IWIN), AROME-Arctic forecasts, ice charts (Norwegian Ice Service) | [VERIFY — normally CC BY 4.0 / NLOD] |
-| Norwegian Water Resources and Energy Directorate (NVE) / Varsom | Avalanche warnings, slope steepness, run-out areas | [Norwegian Licence for Open Government Data (NLOD)](https://data.norge.no/nlod/en/2.0) [VERIFY with NVE for slope steepness and run-out areas] |
+| Norwegian Polar Institute (NPI) | Topographic map, winter satellite image, geology, nature reserves, traffic regulations, place names, terrain model (elevation) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Norwegian Polar Institute (NPI) | Orthophotos (aerial images) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): no commercial use |
+| Norwegian Meteorological Institute (MET Norway) | Weather observations (Frost API), AROME-Arctic forecasts, ice charts (Norwegian Ice Service), and the observations it distributes for IWIN, IWOOS and PermaMeteoCommunity | [NLOD](https://data.norge.no/nlod/en/2.0) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Norwegian Water Resources and Energy Directorate (NVE) / Varsom | Avalanche warnings, slope steepness, run-out areas | [Norwegian Licence for Open Government Data (NLOD)](https://data.norge.no/nlod/en/2.0) |
 | Varsom Regobs, operated by NVE | Snow and landslide observations and photos reported by Regobs users | [NLOD](https://data.norge.no/nlod/en/2.0) and the [Regobs terms of service](https://varsom.no/en/about/regobs/regobs-about-data-terms-of-service-and-privacy-policy/) |
-| Norwegian Environment Agency (Miljødirektoratet) | Motor traffic rules, bird cliff speed limits, landing sites | [VERIFY — normally NLOD] |
-| Norwegian Mapping Authority (Kartverket) | Nautical charts (raster) — **not for navigation** | [VERIFY — normally CC BY 4.0] |
-| Esri and its data partners | World Imagery basemap | Esri terms of use [VERIFY that the current use and attribution comply] |
-| Holfuy | Weather station observations | Holfuy API terms [VERIFY] |
-| UNIS and research partners (e.g. IWOOS, Svalbox, Living Ice Project) | Instrument deployments, buoys, photospheres | [VERIFY per source] |
+| Norwegian Environment Agency (Miljødirektoratet) | Motor traffic rules, bird cliff speed limits, landing sites | [NLOD](https://data.norge.no/nlod/en/2.0) |
+| Norwegian Mapping Authority (Kartverket) | Nautical charts (raster) — **not for navigation** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Esri and its data partners | World Imagery basemap | Esri terms of use [VERIFY that the current use is licensed]. Not open data: you may not download or reuse the images |
+| Holfuy | Weather station observations | [Holfuy API terms](https://holfuy.com/en/terms#API): name Holfuy as the source and link to the station's page |
+| Svalbox | Photospheres (360° images) | The Creative Commons licence stated on each Zenodo record, for example [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (no commercial use) |
+| The Living Ice Project | Photospheres (360° images) | Shown with the project's permission and credited to it. Ask the project before you reuse an image |
+| UNIS | UNIS weather stations and instrument deployments | [VERIFY the licence UNIS gives for its own data] |
 
-3.3 You may use information from the Service, for example in prints, reports, publications and presentations, if you **credit the original Data Provider** and follow the Data Provider's licence. If a Data Provider's licence is more restrictive than these Terms, the Data Provider's licence applies.
+3.3 **Reusing data.** UNIS cannot give you rights to data it does not own, and these Terms do not do so. You may use data shown in the Service, for example in prints, reports, publications and presentations, only as the Data Provider's licence allows. Open licences such as CC BY 4.0 and NLOD require you to credit the Data Provider, refer to the licence, and say if you changed the data. CC BY-NC 4.0 does not allow commercial use. A map you export can combine data under several licences, and you must follow all of them.
 
 3.4 UNIS is not responsible for how accurate, available or complete third-party data is. A Data Provider may change or withdraw its data at any time.
 
 3.5 **Regobs observations.** Observations from [Varsom Regobs](https://www.regobs.no/) are reported by its users and provided "as is". UNIS does not check them. If you reuse an observation or a photo, credit Regobs and the observer or photographer. The NLOD licence does not cover personal data or rights held by others, so you may need permission, for example to reuse a photo in which a person can be recognised.
+
+3.6 **Data we have changed.** Some layers are made from a Data Provider's data but are not the provider's own product. The avalanche forecast map is calculated from the Varsom forecast and NPI's terrain model, and the weather forecast maps are drawn from MET Norway's data. The Data Providers have not checked or approved these maps. On the avalanche forecast map, **a slope without colour is not necessarily safe**. Always read the full bulletin on [Varsom.no](https://www.varsom.no).
+
+3.7 **Names and logos.** The names and logos of the Data Providers belong to them. The Service shows them only to credit the source. This does not mean that a Data Provider endorses the Service.
 
 ## 4. Acceptable use
 
@@ -93,7 +100,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 5. use the Service in breach of Norwegian law or of the terms of the Data Providers;
 6. present the Service, or data from it, in a way that suggests UNIS or a Data Provider has endorsed you, your product or your activity.
 
-4.3 **APIs.** The backend services (for example observations, forecasts, elevation and map tiles) can be reached over the internet because the web application needs them. That does not make them a public API. Any other use of these endpoints needs written permission from UNIS. If you want to reuse the data, get it from the original Data Provider or run your own instance of the open-source software.
+4.3 **APIs.** The backend services (for example observations, forecasts, elevation and map tiles) can be reached over the internet because the web application needs them. That does not make them a public API. Any other use of these endpoints needs written permission from UNIS. If you want to reuse the data, get it from the original Data Provider or run your own instance of the open-source software. Sections 4.2 and 4.3 protect the Service and its servers. They do not limit the rights that a Data Provider's licence, such as CC BY or NLOD, gives you to the data itself.
 
 4.4 **Security issues.** Report vulnerabilities privately to [SECURITY CONTACT EMAIL] and not in a public GitHub issue. Give UNIS reasonable time to fix the issue before you disclose it.
 
@@ -144,7 +151,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 9.1 These Terms are governed by **Norwegian law**. Under the Svalbard Act § 2, Norwegian private law applies in Svalbard.
 
-9.2 Please contact UNIS first at <post@unis.no> so that a dispute can be settled amicably. If no settlement is reached, the dispute goes to the ordinary Norwegian courts. The agreed venue is **Nord-Troms og Senja tingrett** [VERIFY the court that currently has jurisdiction for Svalbard]. A user who is a consumer may also use the venue that mandatory law gives them.
+9.2 Please contact UNIS first at <post@unis.no> so that a dispute can be settled amicably. If no settlement is reached, the dispute goes to the ordinary Norwegian courts. The agreed venue is **Nord-Troms og Senja tingrett**, the district court for Svalbard. A user who is a consumer may also use the venue that mandatory law gives them.
 
 9.3 If any provision of these Terms is found invalid, the remaining provisions still apply.
 
