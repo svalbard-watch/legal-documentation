@@ -2,7 +2,7 @@
 title: Privacy Policy
 document: privacy_policy
 language: en
-version: 0.0.2
+version: 0.0.3
 status: draft
 effective_date: null
 last_reviewed: 2026-12-11
@@ -128,6 +128,7 @@ Many map layers are **not** served from our servers. Your browser fetches them d
 | Norwegian Polar Institute (geodata.npolar.no, api.npolar.no) | Topographic map, orthophotos, geology, nature reserves, traffic regulations; **place-name search** | Norway |
 | Norwegian Mapping Authority / Geonorge (wms.geonorge.no) | Nautical chart | Norway |
 | NVE / Varsom (gis3.nve.no, varsom.no) | Slope steepness and run-out maps; avalanche danger icons | Norway |
+| NVE / Varsom Regobs (api.regobs.no) | Snow and landslide observations, including photos | Norway |
 | Norwegian Environment Agency (kart2.miljodirektoratet.no) | Motor traffic rules, bird cliff restrictions, landing sites | Norway |
 | Esri, Inc. (services.arcgisonline.com) | World Imagery satellite basemap | **USA** |
 | Zenodo, operated by CERN (zenodo.org) | Photosphere (360°) images from Svalbox | Switzerland (CERN) |
@@ -135,6 +136,8 @@ Many map layers are **not** served from our servers. Your browser fetches them d
 | GitHub, Inc. (avatars.githubusercontent.com) | Contributor avatars in the *About* tab | **USA** |
 
 Layers such as the sea-ice chart, the avalanche forecast, weather observations, weather forecasts, elevation and the photosphere descriptions (metadata) are processed or cached by UNIS and served from our own servers. The *About* tab data (list of contributors, references and version information) and the legal documents are published on GitHub, but fetched and cached by our servers, so GitHub receives requests from our servers only, never your IP address. For all of these, the original provider does not receive your IP address. The photosphere images themselves are not served by UNIS: they are loaded directly from the hosts listed above.
+
+**Observations from Varsom Regobs.** When you switch on the Regobs layer, your browser also sends the time period and the type of observations you want to see, and the ID of any observation you open. The observations are reported by users of Regobs and published by NVE. They can contain personal data about the observer or other people: a nickname, a competence level, the time and place of the observation, text and photos. The Service shows this information as Regobs publishes it, and UNIS does not store a copy on its servers. If you want an observation about you to be corrected or deleted, use Regobs or contact NVE (see [NVE's privacy policy](https://www.nve.no/nves-personvernerklaering/), in Norwegian).
 
 If you do not want your IP address sent to a particular provider, do not switch on that provider's layers.
 

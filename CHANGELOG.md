@@ -8,6 +8,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Privacy Policy (`privacy_policy_EN.md`)
 
+### 0.0.3 - 2026-12-12
+
+- Privacy policy 0.0.3: describe the Varsom Regobs observations loaded from api.regobs.no
+
 ### 0.0.2 - 2026-12-11
 
 - Privacy policy 0.0.2: address the DPO review (ekomloven § 3-15, statistics, log retention, Cloudflare)
