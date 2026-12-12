@@ -40,7 +40,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 1.1 These Terms of Service ("Terms") govern your use of the Svalbard Watch web application and the related web services that UNIS operates at [PRODUCTION URL] and its subdomains (together, the "Service").
 
-1.2 UNIS operates the Service as part of the Arctic Safety Centre. The Service is provided free of charge.
+1.2 UNIS operates the Service through the Arctic Geophysics Department (AGF). The Service is provided free of charge.
 
 1.3 You accept these Terms when you tick the confirmation box shown the first time you open the Service, or when you otherwise use the Service. If you do not accept them, do not use the Service.
 
@@ -75,9 +75,9 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 | Holfuy | Weather station observations | [Holfuy API terms](https://holfuy.com/en/terms#API): name Holfuy as the source and link to the station's page |
 | Svalbox | Photospheres (360° images) | The Creative Commons licence stated on each Zenodo record, for example [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (no commercial use) |
 | The Living Ice Project | Photospheres (360° images) | Shown with the project's permission and credited to it. Ask the project before you reuse an image |
-| UNIS | UNIS weather stations and instrument deployments | [VERIFY the licence UNIS gives for its own data] |
+| UNIS | UNIS weather stations and instrument deployments | [UNIS's terms for its weather data](https://www.unis.no/facilities/weather-stations/): non-commercial use only, and UNIS must be acknowledged as the source. The data is not quality controlled |
 
-3.3 **Reusing data.** UNIS cannot give you rights to data it does not own, and these Terms do not do so. You may use data shown in the Service, for example in prints, reports, publications and presentations, only as the Data Provider's licence allows. Open licences such as CC BY 4.0 and NLOD require you to credit the Data Provider, refer to the licence, and say if you changed the data. CC BY-NC 4.0 does not allow commercial use. A map you export can combine data under several licences, and you must follow all of them.
+3.3 **Reusing data.** UNIS cannot give you rights to data it does not own, and these Terms do not do so. You may use data shown in the Service, for example in prints, reports, publications and presentations, only as the Data Provider's licence allows. Open licences such as CC BY 4.0 and NLOD require you to credit the Data Provider, refer to the licence, and say if you changed the data. Data under CC BY-NC 4.0, and UNIS's own data, may not be used commercially. A map you export can combine data under several licences, and you must follow all of them.
 
 3.4 UNIS is not responsible for how accurate, available or complete third-party data is. A Data Provider may change or withdraw its data at any time.
 
@@ -158,7 +158,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 ## 10. Contact
 
 Universitetssenteret på Svalbard AS (UNIS)
-[DEPARTMENT / Arctic Safety Centre]
+Arctic Geophysics Department (AGF)
 P.O. Box 156, 9171 Longyearbyen, Norway
 Email: <post@unis.no>
 Bug reports and feature requests: <https://github.com/svalbard-watch/SWI/issues>
