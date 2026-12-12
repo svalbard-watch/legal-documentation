@@ -2,7 +2,7 @@
 title: Terms of Service
 document: terms_of_service
 language: en
-version: 0.0.2
+version: 0.0.3
 status: draft
 effective_date: null
 last_reviewed: null
@@ -26,7 +26,7 @@ last_reviewed: null
 
 Svalbard Watch is a **planning aid**. It brings together maps, weather observations, weather forecasts, sea-ice charts and avalanche information from several sources on one map. It does **not** replace your own judgement, training, equipment or the official sources.
 
-- **Data can be wrong, incomplete, out of date or unavailable.** Forecasts are model output. Observations come from automatic stations that can fail or report wrong values. Ice charts and avalanche warnings are only correct as of the time they were issued. What Svalbard Watch shows can be delayed compared with the original source, or can differ from it.
+- **Data can be wrong, incomplete, out of date or unavailable.** Forecasts are model output. Weather observations come from automatic stations that can fail or report wrong values. Snow and landslide observations from Varsom Regobs are reported by people and can be wrong or incomplete. Ice charts and avalanche warnings are only correct as of the time they were issued. What Svalbard Watch shows can be delayed compared with the original source, or can differ from it.
 - **Always check the official sources before you decide anything**, including the avalanche warnings on [Varsom.no](https://www.varsom.no), the official forecasts and warnings from the Norwegian Meteorological Institute ([yr.no](https://www.yr.no) / [met.no](https://www.met.no)), the ice charts from the Norwegian Ice Service, and the information and rules published by the [Governor of Svalbard (Sysselmesteren)](https://www.sysselmesteren.no).
 - **Not for navigation.** Nautical charts, topographic maps, satellite images and route tools in Svalbard Watch must not be used for navigation at sea or on land.
 - **Regulations shown are for information only.** The layers on motor traffic, protected areas, landing sites and other regulations may be incomplete or out of date. The legally binding rules are those adopted by the Norwegian authorities and published by Sysselmesteren, the Norwegian Environment Agency and Lovdata.
@@ -66,7 +66,8 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 |---|---|---|
 | Norwegian Polar Institute (NPI) | Topographic map, orthophotos, geology, nature reserves, traffic regulations, place names, terrain model (elevation) | [VERIFY — normally CC BY 4.0] |
 | Norwegian Meteorological Institute (MET Norway) | Weather observations (Frost API, IWIN), AROME-Arctic forecasts, ice charts (Norwegian Ice Service) | [VERIFY — normally CC BY 4.0 / NLOD] |
-| Norwegian Water Resources and Energy Directorate (NVE) / Varsom | Avalanche warnings, slope steepness, run-out areas | [VERIFY — normally NLOD / CC BY 4.0] |
+| Norwegian Water Resources and Energy Directorate (NVE) / Varsom | Avalanche warnings, slope steepness, run-out areas | [Norwegian Licence for Open Government Data (NLOD)](https://data.norge.no/nlod/en/2.0) [VERIFY with NVE for slope steepness and run-out areas] |
+| Varsom Regobs, operated by NVE | Snow and landslide observations and photos reported by Regobs users | [NLOD](https://data.norge.no/nlod/en/2.0) and the [Regobs terms of service](https://varsom.no/en/about/regobs/regobs-about-data-terms-of-service-and-privacy-policy/) |
 | Norwegian Environment Agency (Miljødirektoratet) | Motor traffic rules, bird cliff speed limits, landing sites | [VERIFY — normally NLOD] |
 | Norwegian Mapping Authority (Kartverket) | Nautical charts (raster) — **not for navigation** | [VERIFY — normally CC BY 4.0] |
 | Esri and its data partners | World Imagery basemap | Esri terms of use [VERIFY that the current use and attribution comply] |
@@ -76,6 +77,8 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 3.3 You may use information from the Service, for example in prints, reports, publications and presentations, if you **credit the original Data Provider** and follow the Data Provider's licence. If a Data Provider's licence is more restrictive than these Terms, the Data Provider's licence applies.
 
 3.4 UNIS is not responsible for how accurate, available or complete third-party data is. A Data Provider may change or withdraw its data at any time.
+
+3.5 **Regobs observations.** Observations from [Varsom Regobs](https://www.regobs.no/) are reported by its users and provided "as is". UNIS does not check them. If you reuse an observation or a photo, credit Regobs and the observer or photographer. The NLOD licence does not cover personal data or rights held by others, so you may need permission, for example to reuse a photo in which a person can be recognised.
 
 ## 4. Acceptable use
 

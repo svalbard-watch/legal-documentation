@@ -18,6 +18,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Terms of Service (`terms_of_service_EN.md`)
 
+### 0.0.3 - 2026-12-12
+
+- Terms of service 0.0.3: add the Varsom Regobs observations and the NLOD licence for NVE data
+
 ### 0.0.2 - 2026-11-06
 
 - Merge branch 'main' into Test
