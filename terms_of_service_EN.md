@@ -2,7 +2,7 @@
 title: Terms of Service
 document: terms_of_service
 language: en
-version: 0.0.3
+version: 0.0.4
 status: draft
 effective_date: null
 last_reviewed: null
@@ -64,8 +64,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 | Data Provider | Data | Licence / terms |
 |---|---|---|
-| Norwegian Polar Institute (NPI) | Topographic map, winter satellite image, geology, nature reserves, traffic regulations, place names, terrain model (elevation) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Norwegian Polar Institute (NPI) | Orthophotos (aerial images) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): no commercial use |
+| Norwegian Polar Institute (NPI) | Topographic map, winter satellite image, geology, nature reserves, traffic regulations, place names, terrain model (elevation), orthophotos (aerial images) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Norwegian Meteorological Institute (MET Norway) | Weather observations (Frost API), AROME-Arctic forecasts, ice charts (Norwegian Ice Service), and the observations it distributes for IWIN, IWOOS and PermaMeteoCommunity | [NLOD](https://data.norge.no/nlod/en/2.0) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Norwegian Water Resources and Energy Directorate (NVE) / Varsom | Avalanche warnings, slope steepness, run-out areas | [Norwegian Licence for Open Government Data (NLOD)](https://data.norge.no/nlod/en/2.0) |
 | Varsom Regobs, operated by NVE | Snow and landslide observations and photos reported by Regobs users | [NLOD](https://data.norge.no/nlod/en/2.0) and the [Regobs terms of service](https://varsom.no/en/about/regobs/regobs-about-data-terms-of-service-and-privacy-policy/) |
