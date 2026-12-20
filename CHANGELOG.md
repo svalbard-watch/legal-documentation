@@ -8,6 +8,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Privacy Policy (`privacy_policy_EN.md`)
 
+### 0.0.7 - 2026-12-20
+
+- Privacy policy 0.0.7: set the production domain to svalbardwatch.no
+
 ### 0.0.6 - 2026-12-20
 
 - Privacy policy 0.0.6: separate Cloudflare DNS from the temporary proxy
