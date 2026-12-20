@@ -2,7 +2,7 @@
 title: Terms of Service
 document: terms_of_service
 language: en
-version: 0.0.4
+version: 0.0.5
 status: draft
 effective_date: null
 last_reviewed: null
@@ -16,7 +16,7 @@ last_reviewed: null
 
 | | |
 |---|---|
-| **Service** | Svalbard Watch (also published as *Svalbard Weather Information*, "SWI"), available at [PRODUCTION URL] |
+| **Service** | Svalbard Watch (also published as *Svalbard Weather Information*, "SWI"), available at <https://svalbardwatch.no> |
 | **Service provider** | Universitetssenteret på Svalbard AS (The University Centre in Svalbard, "UNIS"), org. no. 985 204 454, P.O. Box 156, 9171 Longyearbyen, Norway |
 | **Contact** | post@unis.no · bug reports: <https://github.com/svalbard-watch/SWI/issues> |
 
@@ -38,7 +38,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 ## 1. About these terms
 
-1.1 These Terms of Service ("Terms") govern your use of the Svalbard Watch web application and the related web services that UNIS operates at [PRODUCTION URL] and its subdomains (together, the "Service").
+1.1 These Terms of Service ("Terms") govern your use of the Svalbard Watch web application and the related web services that UNIS operates at <https://svalbardwatch.no> and all its subdomains (together, the "Service").
 
 1.2 UNIS operates the Service through the Arctic Geophysics Department (AGF). The Service is provided free of charge.
 
@@ -70,7 +70,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 | Varsom Regobs, operated by NVE | Snow and landslide observations and photos reported by Regobs users | [NLOD](https://data.norge.no/nlod/en/2.0) and the [Regobs terms of service](https://varsom.no/en/about/regobs/regobs-about-data-terms-of-service-and-privacy-policy/) |
 | Norwegian Environment Agency (Miljødirektoratet) | Motor traffic rules, bird cliff speed limits, landing sites | [NLOD](https://data.norge.no/nlod/en/2.0) |
 | Norwegian Mapping Authority (Kartverket) | Nautical charts (raster) — **not for navigation** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Esri and its data partners | World Imagery basemap | Esri terms of use [VERIFY that the current use is licensed]. Not open data: you may not download or reuse the images |
+| Esri and its data partners | World Imagery basemap | [Esri terms of use](https://www.esri.com/en-us/legal/terms/full-master-agreement). Not open data: the images are shown through our own servers and you may not download, export, copy, store offline or reuse them, or use them to build another service |
 | Holfuy | Weather station observations | [Holfuy API terms](https://holfuy.com/en/terms#API): name Holfuy as the source and link to the station's page |
 | Svalbox | Photospheres (360° images) | The Creative Commons licence stated on each Zenodo record, for example [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (no commercial use) |
 | The Living Ice Project | Photospheres (360° images) | Shown with the project's permission and credited to it. Ask the project before you reuse an image |
@@ -101,7 +101,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 4.3 **APIs.** The backend services (for example observations, forecasts, elevation and map tiles) can be reached over the internet because the web application needs them. That does not make them a public API. Any other use of these endpoints needs written permission from UNIS. If you want to reuse the data, get it from the original Data Provider or run your own instance of the open-source software. Sections 4.2 and 4.3 protect the Service and its servers. They do not limit the rights that a Data Provider's licence, such as CC BY or NLOD, gives you to the data itself.
 
-4.4 **Security issues.** Report vulnerabilities privately to [SECURITY CONTACT EMAIL] and not in a public GitHub issue. Give UNIS reasonable time to fix the issue before you disclose it.
+4.4 **Security issues.** Report vulnerabilities privately through [GitHub private vulnerability reporting](https://github.com/svalbard-watch/SWI/security/advisories/new) and not in a public GitHub issue. Give UNIS reasonable time to fix the issue before you disclose it.
 
 4.5 UNIS may block or limit access by a user, an IP address or a client that breaches this section or puts the Service at risk.
 
@@ -144,7 +144,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 8.2 If a change is material, the Service will ask you to accept the new version before you continue. If you do not accept, you must stop using the Service.
 
-8.3 Earlier versions are kept in the public source repository at [[svalbard-watch/legal-documentation/releases]](https://github.com/svalbard-watch/legal-documentation/releases).
+8.3 Earlier versions are kept in the public source repository at [svalbard-watch/legal-documentation/releases](https://github.com/svalbard-watch/legal-documentation/releases).
 
 ## 9. Governing law and disputes
 
