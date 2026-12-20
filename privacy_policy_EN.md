@@ -2,7 +2,7 @@
 title: Privacy Policy
 document: privacy_policy
 language: en
-version: 0.0.5
+version: 0.0.6
 status: draft
 effective_date: null
 last_reviewed: 2026-12-20
@@ -28,7 +28,7 @@ last_reviewed: 2026-12-20
 - Svalbard Watch has **no user accounts**. We do not ask for your name, email address or any other details about you.
 - Your settings, drawn routes, pins and imported GPS tracks are **stored only in your browser**, on your device. They are not sent to us.
 - Our servers keep **technical logs**, including IP addresses, to run and protect the Service.
-- During an attack, or ahead of an expected peak in traffic, we may route traffic through **Cloudflare** (USA) for a limited time to keep the Service available (see sections 4 and 7).
+- **Cloudflare** (USA) hosts our domain name system (DNS): it tells browsers where to find our servers, but your traffic to the Service does not pass through it. During an attack, or ahead of an expected peak in traffic, we may also route traffic through Cloudflare for a limited time to keep the Service available (see sections 4 and 7).
 - **Only if you agree**, we collect **privacy-friendly, cookie-free statistics** ([Umami](https://umami.is), hosted by UNIS) about how the Service is used. We ask after you accept the Terms of Service, and you can change your mind at any time in the settings. Nothing is collected if your browser sends Do Not Track or Global Privacy Control. These statistics are not used to identify individual users or for advertising.
 - Some map layers and contributor avatars are loaded by your browser **directly from the original provider**. Those providers receive your IP address (see section 5). The project information and legal documents shown in the Service are fetched by our servers, so GitHub does not see your IP address.
 - We do not sell your data, use it for advertising, or build profiles of you.
@@ -118,9 +118,14 @@ Bug reports and feature requests are handled on **GitHub** (<https://github.com/
 | Processor | Role | Location | Safeguards |
 |---|---|---|---|
 | Hetzner Online GmbH (Germany) | Cloud servers that host the Service, including the logs and statistics, with automatic network-level protection against denial-of-service (DDoS) attacks. In normal operation, traffic reaches our servers directly, through our own reverse proxy (Traefik), with no CDN or other intermediary | Data centre in **Finland** (EU/EEA) | Data processing agreement under GDPR Art. 28 |
-| Cloudflare, Inc. (USA), **temporary use only** | Protection against attacks and traffic peaks (reverse proxy, content delivery network, DDoS protection, basic web application firewall). Not used in normal operation, see below | Worldwide network; company in the **USA** | Data processing agreement under GDPR Art. 28; EU–US Data Privacy Framework; Standard Contractual Clauses in the agreement as a fallback |
+| Cloudflare, Inc. (USA), **DNS** | Hosts the domain name system (DNS) of the Service, so that browsers can find our servers. It answers the lookups made by your DNS resolver (usually your internet provider's) and sees the resolver's address and the name looked up, not normally your own IP address. Your traffic to the Service does not pass through Cloudflare | Worldwide network; company in the **USA** | Data processing agreement under GDPR Art. 28; EU–US Data Privacy Framework; Standard Contractual Clauses in the agreement as a fallback |
+| Cloudflare, Inc. (USA), **reverse proxy, temporary use only** | Protection against attacks and traffic peaks (reverse proxy, content delivery network, DDoS protection, basic web application firewall). Off in normal operation, see below | Worldwide network; company in the **USA** | Data processing agreement under GDPR Art. 28; EU–US Data Privacy Framework; Standard Contractual Clauses in the agreement as a fallback |
 
-**Cloudflare, temporary use only.** Cloudflare is not used in normal operation. We may switch it on when an attack or abnormal traffic threatens the availability of the Service, or ahead of an expected peak in load (for example a major release, a workshop or an event), and we switch it off when it is no longer needed. While it is on, all traffic to the Service passes through Cloudflare. Cloudflare decrypts the connection (TLS) and processes your IP address, the request metadata listed in section 3.1, and the content of your requests, for example the coordinates in a location request (section 3.2). Cloudflare keeps this data for its own retention periods, and on the plan we use, the processing can take place in any Cloudflare data centre worldwide. We do not turn on Cloudflare's optional features, such as its web analytics. The legal basis is GDPR Art. 6(1)(f): our legitimate interest in keeping the Service available and secure (see also GDPR Art. 32).
+**Cloudflare DNS.** The legal basis is GDPR Art. 6(1)(f): our legitimate interest in making the Service reachable under its domain name.
+
+**Cloudflare as a reverse proxy, temporary use only.** In normal operation, your traffic does not pass through Cloudflare. We may switch the proxy on when an attack or abnormal traffic threatens the availability of the Service, or ahead of an expected peak in load (for example a major release, a workshop or an event), and we switch it off when it is no longer needed. While it is on, all traffic to the Service passes through Cloudflare. Cloudflare decrypts the connection (TLS) and processes your IP address, the request metadata listed in section 3.1, and the content of your requests, for example the coordinates in a location request (section 3.2). Cloudflare keeps this data for its own retention periods, and on the plan we use, the processing can take place in any Cloudflare data centre worldwide. We do not turn on Cloudflare's optional features, such as its web analytics. The legal basis is GDPR Art. 6(1)(f): our legitimate interest in keeping the Service available and secure (see also GDPR Art. 32).
+
+**Cloudflare's own processing.** For both uses, Cloudflare also processes some data about the lookups and the traffic, such as IP addresses, request metrics and signs of attacks, as an independent controller, to operate and secure its own network. This is described in [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/), and UNIS does not control it.
 
 ## 5. Map layers loaded directly from data providers
 
@@ -153,7 +158,8 @@ We do not sell or rent personal data. Apart from the processors in section 4 and
 In normal operation, UNIS stores and processes the data it controls inside the EEA (Finland). Transfers outside the EEA happen only:
 
 - when your browser loads resources directly from providers in the USA (section 5): the Esri basemap and the contributor avatars hosted by GitHub (USA), and the photosphere images hosted by Zenodo at CERN (Switzerland, a country the European Commission recognises as providing an adequate level of data protection);
-- while Cloudflare is switched on for a limited time (section 4): your requests are then processed by Cloudflare, Inc. (USA) under the EU–US Data Privacy Framework, with the Standard Contractual Clauses in Cloudflare's data processing agreement as a fallback.
+- for the DNS lookups of our domain, which Cloudflare's worldwide network answers (section 4). Cloudflare receives the address of your DNS resolver, not normally your own, under the same transfer basis as below;
+- while the Cloudflare proxy is switched on for a limited time (section 4): your requests are then processed by Cloudflare, Inc. (USA) under the EU–US Data Privacy Framework, with the Standard Contractual Clauses in Cloudflare's data processing agreement as a fallback.
 
 ## 8. Your rights
 
