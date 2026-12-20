@@ -2,7 +2,7 @@
 title: Privacy Policy
 document: privacy_policy
 language: en
-version: 0.0.6
+version: 0.0.7
 status: draft
 effective_date: null
 last_reviewed: 2026-12-20
@@ -16,7 +16,7 @@ last_reviewed: 2026-12-20
 
 | | |
 |---|---|
-| **Service** | Svalbard Watch ("SWI"), at [PRODUCTION URL] |
+| **Service** | Svalbard Watch ("SWI"), at <https://svalbardwatch.no> |
 | **Controller** | Universitetssenteret på Svalbard AS (UNIS), org. no. 985 204 454, P.O. Box 156, 9171 Longyearbyen, Norway |
 | **Contact** | post@unis.no |
 | **Data Protection Officer** | Ragnhild Utne, UNIS DPO / GDPR officer, ragnhildu@unis.no |
@@ -105,7 +105,7 @@ To work, including in the field without a network connection, the Service stores
 
 **This information stays on your device and is not sent to UNIS.** Importing GPS files from a connected device happens entirely inside your browser.
 
-These storage operations are strictly necessary to provide functions you have asked for, so under ekomloven § 3-15 they do not require consent. You can delete the data at any time by clearing the site data for [PRODUCTION DOMAIN] in your browser settings. Doing so permanently removes your drawings and imported tracks, so export anything you want to keep first.
+These storage operations are strictly necessary to provide functions you have asked for, so under ekomloven § 3-15 they do not require consent. You can delete the data at any time by clearing the site data for svalbardwatch.no in your browser settings. Doing so permanently removes your drawings and imported tracks, so export anything you want to keep first.
 
 ### 3.5 Contacting us and reporting issues
 
