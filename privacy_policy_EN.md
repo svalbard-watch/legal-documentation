@@ -2,7 +2,7 @@
 title: Privacy Policy
 document: privacy_policy
 language: en
-version: 0.0.7
+version: 0.0.8
 status: draft
 effective_date: null
 last_reviewed: 2026-12-20
@@ -138,12 +138,11 @@ Many map layers are **not** served from our servers. Your browser fetches them d
 | NVE / Varsom (gis3.nve.no, varsom.no) | Slope steepness and run-out maps; avalanche danger icons | Norway |
 | NVE / Varsom Regobs (api.regobs.no) | Snow and landslide observations, including photos | Norway |
 | Norwegian Environment Agency (kart2.miljodirektoratet.no) | Motor traffic rules, bird cliff restrictions, landing sites | Norway |
-| Esri, Inc. (services.arcgisonline.com) | World Imagery satellite basemap | **USA** |
 | Zenodo, operated by CERN (zenodo.org) | Photosphere (360°) images from Svalbox | Switzerland (CERN) |
 | The Living Ice Project (static.livingiceproject.com) | Photosphere (360°) images from the Living Ice Project | Norway |
 | GitHub, Inc. (avatars.githubusercontent.com) | Contributor avatars in the *About* tab | **USA** |
 
-Layers such as the sea-ice chart, the avalanche forecast, weather observations, weather forecasts, elevation and the photosphere descriptions (metadata) are processed or cached by UNIS and served from our own servers. The *About* tab data (list of contributors, references and version information) and the legal documents are published on GitHub, but fetched and cached by our servers, so GitHub receives requests from our servers only, never your IP address. For all of these, the original provider does not receive your IP address. The photosphere images themselves are not served by UNIS: they are loaded directly from the hosts listed above.
+Layers such as the sea-ice chart, the avalanche forecast, weather observations, weather forecasts, elevation, the World Imagery satellite basemap from Esri and the photosphere descriptions (metadata) are processed or cached by UNIS and served from our own servers. The *About* tab data (list of contributors, references and version information) and the legal documents are published on GitHub, but fetched and cached by our servers, so GitHub receives requests from our servers only, never your IP address. For all of these, the original provider does not receive your IP address. The photosphere images themselves are not served by UNIS: they are loaded directly from the hosts listed above.
 
 **Observations from Varsom Regobs.** When you switch on the Regobs layer, your browser also sends the time period and the type of observations you want to see, and the ID of any observation you open. The observations are reported by users of Regobs and published by NVE. They can contain personal data about the observer or other people: a nickname, a competence level, the time and place of the observation, text and photos. The Service shows this information as Regobs publishes it, and UNIS does not store a copy on its servers. If you want an observation about you to be corrected or deleted, use Regobs or contact NVE (see [NVE's privacy policy](https://www.nve.no/nves-personvernerklaering/), in Norwegian).
 
@@ -157,7 +156,7 @@ We do not sell or rent personal data. Apart from the processors in section 4 and
 
 In normal operation, UNIS stores and processes the data it controls inside the EEA (Finland). Transfers outside the EEA happen only:
 
-- when your browser loads resources directly from providers in the USA (section 5): the Esri basemap and the contributor avatars hosted by GitHub (USA), and the photosphere images hosted by Zenodo at CERN (Switzerland, a country the European Commission recognises as providing an adequate level of data protection);
+- when your browser loads resources directly from providers in the USA (section 5): the contributor avatars hosted by GitHub (USA), and the photosphere images hosted by Zenodo at CERN (Switzerland, a country the European Commission recognises as providing an adequate level of data protection);
 - for the DNS lookups of our domain, which Cloudflare's worldwide network answers (section 4). Cloudflare receives the address of your DNS resolver, not normally your own, under the same transfer basis as below;
 - while the Cloudflare proxy is switched on for a limited time (section 4): your requests are then processed by Cloudflare, Inc. (USA) under the EU–US Data Privacy Framework, with the Standard Contractual Clauses in Cloudflare's data processing agreement as a fallback.
 
