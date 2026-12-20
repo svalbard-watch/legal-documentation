@@ -8,6 +8,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Privacy Policy (`privacy_policy_EN.md`)
 
+### 0.0.6 - 2026-12-20
+
+- Privacy policy 0.0.6: separate Cloudflare DNS from the temporary proxy
+
 ### 0.0.4 - 2026-12-12
 
 - Statistics older than 13 months are anonymised by mixing records (section 3.3)
