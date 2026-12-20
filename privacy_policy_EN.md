@@ -2,10 +2,10 @@
 title: Privacy Policy
 document: privacy_policy
 language: en
-version: 0.0.4
+version: 0.0.5
 status: draft
 effective_date: null
-last_reviewed: 2026-12-12
+last_reviewed: 2026-12-20
 ---
 
 > **DRAFT: placeholder text, not legally binding.**
@@ -29,7 +29,7 @@ last_reviewed: 2026-12-12
 - Your settings, drawn routes, pins and imported GPS tracks are **stored only in your browser**, on your device. They are not sent to us.
 - Our servers keep **technical logs**, including IP addresses, to run and protect the Service.
 - During an attack, or ahead of an expected peak in traffic, we may route traffic through **Cloudflare** (USA) for a limited time to keep the Service available (see sections 4 and 7).
-- We use **privacy-friendly, cookie-free statistics** ([Umami](https://umami.is), hosted by UNIS) to count visits. These statistics are not used to identify individual users or for advertising.
+- **Only if you agree**, we collect **privacy-friendly, cookie-free statistics** ([Umami](https://umami.is), hosted by UNIS) about how the Service is used. We ask after you accept the Terms of Service, and you can change your mind at any time in the settings. Nothing is collected if your browser sends Do Not Track or Global Privacy Control. These statistics are not used to identify individual users or for advertising.
 - Some map layers and contributor avatars are loaded by your browser **directly from the original provider**. Those providers receive your IP address (see section 5). The project information and legal documents shown in the Service are fetched by our servers, so GitHub does not see your IP address.
 - We do not sell your data, use it for advertising, or build profiles of you.
 
@@ -43,7 +43,7 @@ The software behind the Service is open source, and volunteer contributors devel
 
 The General Data Protection Regulation (GDPR) and the Norwegian Personal Data Act (personopplysningsloven) apply to Svalbard through the regulation FOR-2018-06-15-876.
 
-The Norwegian Electronic Communications Act (ekomloven) § 3-15 also applies. It covers both storing information on your device and reading information from it, whether or not cookies are used. Without your consent, this is allowed only when it is strictly necessary to provide a service you have asked for. Section 3.3 (usage statistics) and section 3.4 (data stored in your browser) explain what the Service reads from or stores on your device.
+The Norwegian Electronic Communications Act (ekomloven) § 3-15 also applies. It covers both storing information on your device and reading information from it, whether or not cookies are used. Without your consent, this is allowed only when it is strictly necessary to provide a service you have asked for. Section 3.3 (usage statistics) and section 3.4 (data stored in your browser) explain what the Service reads from or stores on your device. The statistics script reads information from your device only with your consent (section 3.3).
 
 ### 3.1 Technical server logs
 
@@ -71,6 +71,8 @@ The Service does **not** use your device's GPS or location services.
 
 We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (section 4). We use it to understand how the Service is used, to learn which devices it is used on, and to find bugs.
 
+**When statistics are collected.** After you accept the Terms of Service, the Service asks whether you agree to share usage statistics. Nothing is sent to Umami until you answer yes: what the Service records before your answer stays in your browser's memory, and is sent only if you say yes, or discarded if you say no. Closing the question counts as no. If your browser sends **Do Not Track** or **Global Privacy Control**, you are not asked and nothing is collected. If what we collect changes, we ask you again.
+
 **What is collected for each visit:**
 
 - the parts of the Service you open (for example the map, the layer list or a weather station page), recorded as section names, never as full addresses with search parameters;
@@ -81,22 +83,23 @@ We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (
 - coarse usage events, such as the zoom-level range, the named map region (for example Longyearbyen), the public ID of a weather station, or the size range of an imported file. We never record coordinates, place names, search text, routes or file contents;
 - page-performance measurements (how fast the page loads and responds) and the type of any error, so that we can find and fix bugs.
 
-**What the statistics script does on your device.** To collect the screen size, the browser language and the performance measurements, the statistics script reads this information from your device (ekomloven § 3-15, see section 3). It reads nothing else, stores nothing on your device and sets no cookies.
+**What the statistics script does on your device.** The statistics script is loaded only once you have agreed. To collect the screen size, the browser language and the performance measurements, it then reads this information from your device (ekomloven § 3-15, see section 3). It reads nothing else, stores nothing on your device and sets no cookies.
 
 **Visit records.** Your IP address is not stored. It is combined with your browser details and a secret value (a salt) into a one-way code that groups the page views of one visit, so that repeated page views are not counted twice. The salt changes every month, so visits in different months cannot be linked to each other, and the code cannot be used to recognise you on other websites. Umami stores each visit as a record under that code, together with the events of the visit. Because such a record could in principle relate to one person, we treat it as personal data.
 
 | | |
 |---|---|
-| **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in understanding how the Service is used and in finding bugs, with minimal privacy impact. Reading information from your device is limited to the items listed above. |
+| **Legal basis** | Your consent: GDPR Art. 6(1)(a), and ekomloven § 3-15 for reading information from your device. Reading is limited to the items listed above. |
 | **Retention** | After 13 months at the latest, visit records are automatically anonymised. The codes that group them are replaced by random values, other details are deleted, and the remaining values (page, referring website, browser, operating system, device type and country) are mixed between records of the same month, so that a record no longer describes any real visit. Overall totals stay correct and are kept to compare use over the years. |
-| **Opt-out** | You can opt out at any time: turn on **Do Not Track** or **Global Privacy Control** in your browser, or turn off **Share usage statistics** in the Service's settings. When you opt out, the statistics script is not loaded at all. |
+| **Withdrawing consent** | You can withdraw your consent at any time, as easily as you gave it (GDPR Art. 7(3)): turn off **Share usage statistics** in the Service's settings, which reloads the page without the statistics script, or turn on **Do Not Track** or **Global Privacy Control** in your browser. Withdrawing does not affect the statistics collected before; they are kept and anonymised as described under retention. |
 
 ### 3.4 Data stored in your browser
 
 To work, including in the field without a network connection, the Service stores the following **on your device** using the browser's `localStorage` and `IndexedDB`:
 
-- your settings (language, theme, units, selected and ordered map layers, panel positions, and whether you share usage statistics);
-- which version of the Terms of Service you accepted and whether you finished the introduction tour;
+- your settings (language, theme, units, selected and ordered map layers, panel positions);
+- which version of the Terms of Service you accepted and on which day, and whether you finished the introduction tour;
+- your answer to the usage statistics question (section 3.3), with the day of your answer and the version of the question;
 - routes, areas and pins you draw, trip plans and GPS tracks you import (for example from a Garmin device);
 - copies of maps and data kept by your browser's normal cache.
 
@@ -154,7 +157,7 @@ In normal operation, UNIS stores and processes the data it controls inside the E
 
 ## 8. Your rights
 
-Under the GDPR you have the right to request **access** to, **correction** of, and **erasure** of your personal data, to **restrict** processing, and to **object** to processing based on legitimate interest (Art. 15–18 and 21).
+Under the GDPR you have the right to request **access** to, **correction** of, and **erasure** of your personal data, to **restrict** processing, and to **object** to processing based on legitimate interest (Art. 15–18 and 21). Where we rely on your consent (the usage statistics, section 3.3), you may **withdraw** it at any time (Art. 7(3)); this does not affect what was processed before.
 
 Because the Service has no accounts and the statistics do not store your IP address, we will usually be unable to link log entries or statistics to you (GDPR Art. 11). If you can give us extra information that lets us find your data, for example your IP address and the time you used the Service, we will do our best to help.
 
