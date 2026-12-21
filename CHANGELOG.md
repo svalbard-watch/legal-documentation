@@ -24,6 +24,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 - Privacy policy 0.0.6: separate Cloudflare DNS from the temporary proxy
 
+### 0.0.5 - 2026-12-20
+
+- Usage statistics only with consent: GDPR Art. 6(1)(a) and ekomloven § 3-15 (section 3.3); the stored answer (section 3.4) and the right to withdraw consent (section 8)
+
 ### 0.0.4 - 2026-12-12
 
 - Statistics older than 13 months are anonymised by mixing records (section 3.3)
@@ -41,6 +45,22 @@ typos and formatting. Each document is versioned independently and tagged
 - Placeholder document (title and draft banner only).
 
 ## Terms of Service (`terms_of_service_EN.md`)
+
+### 0.0.6 - 2026-12-21
+
+- Terms of service 0.0.6: what is open source, storage wording and binding language
+
+### 0.0.5 - 2026-12-21
+
+- Set the production URL to svalbardwatch.no and all its subdomains
+- Report vulnerabilities through GitHub private vulnerability reporting
+- Esri: link its terms and state that the imagery may not be downloaded, exported or reused
+- Fix the link to earlier versions in section 8.3
+
+### 0.0.4 - 2026-12-16
+
+- Add UNIS's terms for its own data and name the department
+- NPI confirmed that its orthophotos are CC BY 4.0, not CC BY-NC
 
 ### 0.0.3 - 2026-12-12
 
