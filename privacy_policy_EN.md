@@ -2,10 +2,10 @@
 title: Privacy Policy
 document: privacy_policy
 language: en
-version: 0.0.8
+version: 0.0.9
 status: draft
 effective_date: null
-last_reviewed: 2026-12-20
+last_reviewed: 2026-12-21
 ---
 
 > **DRAFT: placeholder text, not legally binding.**
@@ -37,7 +37,7 @@ last_reviewed: 2026-12-20
 
 UNIS is the controller for the processing described in this policy. UNIS operates the Service through the Arctic Geophysics Department (AGF).
 
-The software behind the Service is open source, and volunteer contributors develop it. Contributors do **not** have access to the personal data processed by the Service, unless they also work for UNIS as operators of the Service and are bound by confidentiality.
+Most of the software behind the Service is open source and published at <https://github.com/svalbard-watch>. The code of the web app itself is not published yet. Volunteer contributors develop the software. Contributors do **not** have access to the personal data processed by the Service, unless they also work for UNIS as operators of the Service and are bound by confidentiality.
 
 ## 3. Which data we process, why, and on what legal basis
 
@@ -65,7 +65,7 @@ The Service does **not** use your device's GPS or location services.
 | | |
 |---|---|
 | **Legal basis** | GDPR Art. 6(1)(f), legitimate interest in providing the functions you ask for |
-| **Retention** | Not stored beyond the technical logs (section 3.1) [and short-term technical caches] |
+| **Retention** | Not stored beyond the technical logs (section 3.1) and short-term technical caches. The caches keep the answer to a request for at most one hour, with no link to who asked. |
 
 ### 3.3 Usage statistics
 
@@ -83,7 +83,7 @@ We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (
 - coarse usage events, such as the zoom-level range, the named map region (for example Longyearbyen), the public ID of a weather station, or the size range of an imported file. We never record coordinates, place names, search text, routes or file contents;
 - page-performance measurements (how fast the page loads and responds) and the type of any error, so that we can find and fix bugs.
 
-**What the statistics script does on your device.** The statistics script is loaded only once you have agreed. To collect the screen size, the browser language and the performance measurements, it then reads this information from your device (ekomloven § 3-15, see section 3). It reads nothing else, stores nothing on your device and sets no cookies.
+**What the statistics script does on your device.** The statistics script is loaded only once you have agreed. It then reads the following from your device (ekomloven § 3-15, see section 3): the screen size, the browser language, the address and title of the page, the referring page, and the performance measurements. It also checks one setting in your browser's storage that can switch the script off. It reads nothing else, stores nothing on your device and sets no cookies. Before anything reaches Umami, our servers remove the parts that are not collected (see the list above), such as the exact screen size and search parameters.
 
 **Visit records.** Your IP address is not stored. It is combined with your browser details and a secret value (a salt) into a one-way code that groups the page views of one visit, so that repeated page views are not counted twice. The salt changes every month, so visits in different months cannot be linked to each other, and the code cannot be used to recognise you on other websites. Umami stores each visit as a record under that code, together with the events of the visit. Because such a record could in principle relate to one person, we treat it as personal data.
 
@@ -109,7 +109,7 @@ These storage operations are strictly necessary to provide functions you have as
 
 ### 3.5 Contacting us and reporting issues
 
-If you email us at post@unis.no, we process your email address and what you write, so that we can answer you (GDPR Art. 6(1)(f)). We delete the correspondence when it is no longer needed, within [N months] at the latest, unless we have to keep it longer, for example under UNIS's archive obligations.
+If you email us at post@unis.no, we process your email address and what you write, so that we can answer you (GDPR Art. 6(1)(f)). We delete the correspondence when it is no longer needed, within 12 months at the latest, unless we have to keep it longer, for example under UNIS's archive obligations.
 
 Bug reports and feature requests are handled on **GitHub** (<https://github.com/svalbard-watch/SWI/issues>). Anything you post there is **public**. GitHub, Inc. processes it under [GitHub's own privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), and GitHub is a separate controller for its platform. Do not include personal or sensitive information in issues.
 
@@ -172,7 +172,7 @@ You may complain to the Norwegian Data Protection Authority, **Datatilsynet** (<
 
 ## 9. Security
 
-The Service is served only over encrypted connections (HTTPS). Only the ports the Service needs are open to the internet, and plain HTTP only redirects to HTTPS. Our hosting provider filters denial-of-service (DDoS) attacks at network level, and our reverse proxy limits the number of requests per IP address. During attacks or expected traffic peaks, we may also use Cloudflare's protection (section 4). Administration interfaces are protected by strong passwords and two-factor authentication. Access to servers and logs is limited to authorised UNIS operators. The software is open source and can be reviewed publicly. Security issues can be reported to [SECURITY CONTACT EMAIL].
+The Service is served only over encrypted connections (HTTPS), and browsers are told to use only HTTPS for it (HSTS). Only the ports the Service needs are open to the internet, and plain HTTP only redirects to HTTPS. Our hosting provider filters denial-of-service (DDoS) attacks at network level, and our reverse proxy limits the number of requests per IP address. During attacks or expected traffic peaks, we may also use Cloudflare's protection (section 4). Administration interfaces are protected by strong passwords and two-factor authentication. Access to servers and logs is limited to authorised UNIS operators. Most of the software is open source and can be reviewed publicly (section 2). Report security issues privately through GitHub's private vulnerability reporting (<https://github.com/svalbard-watch/SWI/security/advisories/new>), not in a public issue.
 
 ## 10. Children
 
@@ -180,4 +180,4 @@ The Service is not aimed at children, and we do not knowingly collect informatio
 
 ## 11. Changes to this policy
 
-We will update this policy when the Service or its processing changes, for example if a new processor or a new data provider is added. Before we add any other external security or content delivery service, or other traffic filtering that processes your data differently, we will update this policy. The version and effective date are shown at the top. Earlier versions are available at [LINK TO VERSION HISTORY].
+We will update this policy when the Service or its processing changes, for example if a new processor or a new data provider is added. Before we add any other external security or content delivery service, or other traffic filtering that processes your data differently, we will update this policy. The version and effective date are shown at the top. Earlier versions are available at <https://github.com/svalbard-watch/legal-documentation/releases>.
