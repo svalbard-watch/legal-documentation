@@ -8,6 +8,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Privacy Policy (`privacy_policy_EN.md`)
 
+### 0.0.9 - 2026-12-21
+
+- Privacy policy 0.0.9: security contact, caches, email retention and what is open source
+
 ### 0.0.8 - 2026-12-20
 
 - Privacy policy 0.0.8: Esri imagery is served through our own servers
