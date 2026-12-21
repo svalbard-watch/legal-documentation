@@ -2,10 +2,10 @@
 title: Terms of Service
 document: terms_of_service
 language: en
-version: 0.0.5
+version: 0.0.6
 status: draft
 effective_date: null
-last_reviewed: null
+last_reviewed: 2026-12-21
 ---
 
 > **DRAFT: placeholder text, not legally binding.**
@@ -46,11 +46,13 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 1.4 How the Service handles personal data is described in a separate [Privacy Policy](privacy_policy_EN.md). The Privacy Policy is not part of these Terms, but you should read it.
 
+1.5 These Terms are written in English. If UNIS publishes a translation, the English version prevails.
+
 ## 2. Open-source software and the hosted Service
 
-2.1 The software behind Svalbard Watch is open source. Many volunteer contributors develop it, and it is published at <https://github.com/svalbard-watch> under the **European Union Public Licence v. 1.2 (EUPL-1.2)**, unless the individual repository states otherwise.
+2.1 Most of the software behind Svalbard Watch is open source. Many volunteer contributors develop it, and it is published at <https://github.com/svalbard-watch> under the **European Union Public Licence v. 1.2 (EUPL-1.2)**, unless the individual repository states otherwise. The code of the web application itself is not published yet.
 
-2.2 **The licence covers the software. These Terms cover the Service.** You may use, study, modify and redistribute the source code under the EUPL-1.2. These Terms do not limit those rights. These Terms only apply to the instance of the software that UNIS hosts.
+2.2 **The licence covers the software. These Terms cover the Service.** You may use, study, modify and redistribute the published source code under the EUPL-1.2. These Terms do not limit those rights. These Terms only apply to the instance of the software that UNIS hosts.
 
 2.3 **Contributors.** The contributors to the source code are not parties to these Terms, and they do not provide the Service to you. As far as the law allows, contributors are not liable for the operation of the Service or for the data it shows (see also Articles 7 and 8 of the EUPL-1.2).
 
@@ -107,7 +109,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 ## 5. Your content and your device
 
-5.1 Some features let you draw routes, add pins, plan trips or import GPS tracks, for example from a Garmin device connected to your computer. That content ("Your Content") is processed in your browser and **stored on your own device**, in the browser's local storage. UNIS does not receive or keep a copy of Your Content, except the coordinates the Service has to send to UNIS servers to answer your requests. For example, sending a route to work out its elevation profile (see the Privacy Policy).
+5.1 Some features let you draw routes, add pins, plan trips or import GPS tracks, for example from a Garmin device connected to your computer. That content ("Your Content") is processed in your browser and **stored on your own device**, in your browser's storage. UNIS does not receive or keep a copy of Your Content, except the coordinates the Service has to send to UNIS servers to answer your requests. For example, sending a route to work out its elevation profile (see the Privacy Policy).
 
 5.2 You keep all rights to Your Content. Because Your Content is stored only on your device, it can be lost if you clear your browser data, change device or browser, or if the browser deletes the data. **Keep your own backups**, for example by exporting your routes. UNIS cannot recover Your Content.
 
