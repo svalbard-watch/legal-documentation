@@ -18,7 +18,7 @@ last_reviewed: 2026-12-21
 |---|---|
 | **Service** | Svalbard Watch (also published as *Svalbard Weather Information*, "SWI"), available at <https://svalbardwatch.no> |
 | **Service provider** | Universitetssenteret på Svalbard AS (The University Centre in Svalbard, "UNIS"), org. no. 985 204 454, P.O. Box 156, 9171 Longyearbyen, Norway |
-| **Contact** | post@unis.no · bug reports: <https://github.com/svalbard-watch/SWI/issues> |
+| **Contact** | <post@unis.no> · bug reports: <https://github.com/svalbard-watch/SWI/issues> |
 
 ---
 

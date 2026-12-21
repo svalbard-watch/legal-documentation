@@ -18,8 +18,8 @@ last_reviewed: 2026-12-21
 |---|---|
 | **Service** | Svalbard Watch ("SWI"), at <https://svalbardwatch.no> |
 | **Controller** | Universitetssenteret på Svalbard AS (UNIS), org. no. 985 204 454, P.O. Box 156, 9171 Longyearbyen, Norway |
-| **Contact** | post@unis.no |
-| **Data Protection Officer** | Ragnhild Utne, UNIS DPO / GDPR officer, ragnhildu@unis.no |
+| **Contact** | <post@unis.no> |
+| **Data Protection Officer** | Ragnhild Utne, UNIS DPO / GDPR officer, <ragnhildu@unis.no> |
 
 ---
 
@@ -109,7 +109,7 @@ These storage operations are strictly necessary to provide functions you have as
 
 ### 3.5 Contacting us and reporting issues
 
-If you email us at post@unis.no, we process your email address and what you write, so that we can answer you (GDPR Art. 6(1)(f)). We delete the correspondence when it is no longer needed, within 12 months at the latest, unless we have to keep it longer, for example under UNIS's archive obligations.
+If you email us at <post@unis.no>, we process your email address and what you write, so that we can answer you (GDPR Art. 6(1)(f)). We delete the correspondence when it is no longer needed, within 12 months at the latest, unless we have to keep it longer, for example under UNIS's archive obligations.
 
 Bug reports and feature requests are handled on **GitHub** (<https://github.com/svalbard-watch/SWI/issues>). Anything you post there is **public**. GitHub, Inc. processes it under [GitHub's own privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), and GitHub is a separate controller for its platform. Do not include personal or sensitive information in issues.
 
@@ -166,7 +166,7 @@ Under the GDPR you have the right to request **access** to, **correction** of, a
 
 Because the Service has no accounts and the statistics do not store your IP address, we will usually be unable to link log entries or statistics to you (GDPR Art. 11). If you can give us extra information that lets us find your data, for example your IP address and the time you used the Service, we will do our best to help.
 
-To exercise your rights, contact post@unis.no or UNIS's Data Protection Officer, Ragnhild Utne, at ragnhildu@unis.no. We will respond to your request within one month of receipt. If an extension is necessary under GDPR Art. 12(3), we will inform you within that period and explain the reasons for the extension.
+To exercise your rights, contact <post@unis.no> or UNIS's Data Protection Officer, Ragnhild Utne, at <ragnhildu@unis.no>. We will respond to your request within one month of receipt. If an extension is necessary under GDPR Art. 12(3), we will inform you within that period and explain the reasons for the extension.
 
 You may complain to the Norwegian Data Protection Authority, **Datatilsynet** (<https://www.datatilsynet.no>), but we would appreciate the chance to resolve your concern first.
 
