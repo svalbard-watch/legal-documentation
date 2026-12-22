@@ -46,6 +46,11 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Terms of Service (`terms_of_service_EN.md`)
 
+### 0.0.7 - 2026-12-22
+
+- Use of the Service, including professional trip planning, is subject to the data licences and restrictions in section 3 (section 4.1)
+- Ice charts and avalanche warnings reflect the assessments made when they were issued and may contain uncertainties or errors
+
 ### 0.0.6 - 2026-12-21
 
 - Terms of service 0.0.6: what is open source, storage wording and binding language

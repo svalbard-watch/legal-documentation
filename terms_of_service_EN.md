@@ -2,10 +2,10 @@
 title: Terms of Service
 document: terms_of_service
 language: en
-version: 0.0.6
+version: 0.0.7
 status: draft
 effective_date: null
-last_reviewed: 2026-12-21
+last_reviewed: 2026-12-22
 ---
 
 > **DRAFT: placeholder text, not legally binding.**
@@ -90,7 +90,7 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 ## 4. Acceptable use
 
-4.1 You may use the Service for personal, educational, research and professional trip planning, as described in these Terms.
+4.1 You may use the Service for personal, educational, research and professional trip planning, subject to these Terms and the applicable data licences and restrictions described in section 3.
 
 4.2 You must not:
 
