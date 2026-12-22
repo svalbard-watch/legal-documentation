@@ -8,6 +8,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Privacy Policy (`privacy_policy_EN.md`)
 
+### 0.0.10 - 2026-12-22
+
+- Withdrawing consent: explain why earlier visit records cannot normally be deleted individually (GDPR Art. 11) and are anonymised instead (section 3.3)
+
 ### 0.0.9 - 2026-12-21
 
 - Privacy policy 0.0.9: security contact, caches, email retention and what is open source
