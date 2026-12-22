@@ -2,17 +2,13 @@
 title: Privacy Policy
 document: privacy_policy
 language: en
-version: 0.0.10
-status: draft
-effective_date: null
+version: 1.0.0
+status: approved
+effective_date: 2027-01-04
 last_reviewed: 2026-12-22
 ---
 
-> **DRAFT: placeholder text, not legally binding.**
-
 # Privacy Policy
-
-> **DRAFT — not in force.** Prepared for legal review. Text in `[SQUARE BRACKETS]` is a placeholder to complete.
 
 | | |
 |---|---|

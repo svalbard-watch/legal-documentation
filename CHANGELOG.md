@@ -8,6 +8,10 @@ typos and formatting. Each document is versioned independently and tagged
 
 ## Privacy Policy (`privacy_policy_EN.md`)
 
+### 1.0.0 - 2026-12-22
+
+- First approved version, effective 4 January 2027
+
 ### 0.0.10 - 2026-12-22
 
 - Withdrawing consent: explain why earlier visit records cannot normally be deleted individually (GDPR Art. 11) and are anonymised instead (section 3.3)
@@ -49,6 +53,10 @@ typos and formatting. Each document is versioned independently and tagged
 - Placeholder document (title and draft banner only).
 
 ## Terms of Service (`terms_of_service_EN.md`)
+
+### 1.0.0 - 2026-12-22
+
+- First approved version, effective 4 January 2027
 
 ### 0.0.7 - 2026-12-22
 

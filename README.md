@@ -11,8 +11,8 @@ the University Centre in Svalbard (UNIS).
 
 | Document | File | Status |
 | --- | --- | --- |
-| Privacy Policy (English) | [privacy_policy_EN.md](privacy_policy_EN.md) | Draft placeholder |
-| Terms of Service (English) | [terms_of_service_EN.md](terms_of_service_EN.md) | Draft placeholder |
+| Privacy Policy (English) | [privacy_policy_EN.md](privacy_policy_EN.md) | Approved, effective 4 January 2027 |
+| Terms of Service (English) | [terms_of_service_EN.md](terms_of_service_EN.md) | Approved, effective 4 January 2027 |
 
 A Norwegian version (`_NO`) may be added later, once confirmed.
 
