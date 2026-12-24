@@ -11,6 +11,7 @@ typos and formatting. Each document is versioned independently and tagged
 ### 1.0.0 - 2026-12-22
 
 - First approved version, effective 4 January 2027
+- Agreeing to share usage statistics is itself recorded as a usage event (sections 3.3 and 3.4)
 
 ### 0.0.10 - 2026-12-22
 

@@ -76,7 +76,7 @@ We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (
 - the browser, operating system and device type, taken from the standard information every browser sends with a request (the user agent);
 - the screen-size category, your browser language, and the language, theme and version of the app;
 - the country, derived from your IP address;
-- coarse usage events, such as the zoom-level range, the named map region (for example Longyearbyen), the public ID of a weather station, or the size range of an imported file. We never record coordinates, place names, search text, routes or file contents;
+- coarse usage events, such as your agreement to share usage statistics, the zoom-level range, the named map region (for example Longyearbyen), the public ID of a weather station, or the size range of an imported file. We never record coordinates, place names, search text, routes or file contents;
 - page-performance measurements (how fast the page loads and responds) and the type of any error, so that we can find and fix bugs.
 
 **What the statistics script does on your device.** The statistics script is loaded only once you have agreed. It then reads the following from your device (ekomloven § 3-15, see section 3): the screen size, the browser language, the address and title of the page, the referring page, and the performance measurements. It also checks one setting in your browser's storage that can switch the script off. It reads nothing else, stores nothing on your device and sets no cookies. Before anything reaches Umami, our servers remove the parts that are not collected (see the list above), such as the exact screen size and search parameters.
@@ -99,7 +99,7 @@ To work, including in the field without a network connection, the Service stores
 - routes, areas and pins you draw, trip plans and GPS tracks you import (for example from a Garmin device);
 - copies of maps and data kept by your browser's normal cache.
 
-**This information stays on your device and is not sent to UNIS.** Importing GPS files from a connected device happens entirely inside your browser.
+**This information stays on your device and is not sent to UNIS**, with one exception: if you agree to share usage statistics, that agreement is recorded as one of the usage events in section 3.3. If you say no, nothing is sent. Importing GPS files from a connected device happens entirely inside your browser.
 
 These storage operations are strictly necessary to provide functions you have asked for, so under ekomloven § 3-15 they do not require consent. You can delete the data at any time by clearing the site data for svalbardwatch.no in your browser settings. Doing so permanently removes your drawings and imported tracks, so export anything you want to keep first.
 
