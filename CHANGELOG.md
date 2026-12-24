@@ -12,6 +12,7 @@ typos and formatting. Each document is versioned independently and tagged
 
 - First approved version, effective 4 January 2027
 - Agreeing to share usage statistics is itself recorded as a usage event (sections 3.3 and 3.4)
+- Protected areas come from the Norwegian Environment Agency, and access bans replace the traffic regulations of the Norwegian Polar Institute (section 5)
 
 ### 0.0.10 - 2026-12-22
 
@@ -58,6 +59,7 @@ typos and formatting. Each document is versioned independently and tagged
 ### 1.0.0 - 2026-12-22
 
 - First approved version, effective 4 January 2027
+- Protected areas and access bans are credited to the Norwegian Environment Agency (section 3)
 
 ### 0.0.7 - 2026-12-22
 

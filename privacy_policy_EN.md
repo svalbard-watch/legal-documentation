@@ -129,11 +129,11 @@ Many map layers are **not** served from our servers. Your browser fetches them d
 
 | Provider | What is loaded directly | Location |
 |---|---|---|
-| Norwegian Polar Institute (geodata.npolar.no, api.npolar.no) | Topographic map, orthophotos, geology, nature reserves, traffic regulations; **place-name search** | Norway |
+| Norwegian Polar Institute (geodata.npolar.no, api.npolar.no) | Topographic map, orthophotos, geology; **place-name search** | Norway |
 | Norwegian Mapping Authority / Geonorge (wms.geonorge.no) | Nautical chart | Norway |
 | NVE / Varsom (gis3.nve.no, varsom.no) | Slope steepness and run-out maps; avalanche danger icons | Norway |
 | NVE / Varsom Regobs (api.regobs.no) | Snow and landslide observations, including photos | Norway |
-| Norwegian Environment Agency (kart2.miljodirektoratet.no) | Motor traffic rules, bird cliff restrictions, landing sites | Norway |
+| Norwegian Environment Agency (kart.miljodirektoratet.no, kart2.miljodirektoratet.no) | Protected areas, access bans, motor traffic rules, bird cliff restrictions, landing sites | Norway |
 | Zenodo, operated by CERN (zenodo.org) | Photosphere (360°) images from Svalbox | Switzerland (CERN) |
 | The Living Ice Project (static.livingiceproject.com) | Photosphere (360°) images from the Living Ice Project | Norway |
 | GitHub, Inc. (avatars.githubusercontent.com) | Contributor avatars in the *About* tab | **USA** |

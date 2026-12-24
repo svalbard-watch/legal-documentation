@@ -62,11 +62,11 @@ Svalbard Watch is a **planning aid**. It brings together maps, weather observati
 
 | Data Provider | Data | Licence / terms |
 |---|---|---|
-| Norwegian Polar Institute (NPI) | Topographic map, winter satellite image, geology, nature reserves, traffic regulations, place names, terrain model (elevation), orthophotos (aerial images) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Norwegian Polar Institute (NPI) | Topographic map, winter satellite image, geology, place names, terrain model (elevation), orthophotos (aerial images) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Norwegian Meteorological Institute (MET Norway) | Weather observations (Frost API), AROME-Arctic forecasts, ice charts (Norwegian Ice Service), and the observations it distributes for IWIN, IWOOS and PermaMeteoCommunity | [NLOD](https://data.norge.no/nlod/en/2.0) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Norwegian Water Resources and Energy Directorate (NVE) / Varsom | Avalanche warnings, slope steepness, run-out areas | [Norwegian Licence for Open Government Data (NLOD)](https://data.norge.no/nlod/en/2.0) |
 | Varsom Regobs, operated by NVE | Snow and landslide observations and photos reported by Regobs users | [NLOD](https://data.norge.no/nlod/en/2.0) and the [Regobs terms of service](https://varsom.no/en/about/regobs/regobs-about-data-terms-of-service-and-privacy-policy/) |
-| Norwegian Environment Agency (Miljødirektoratet) | Motor traffic rules, bird cliff speed limits, landing sites | [NLOD](https://data.norge.no/nlod/en/2.0) |
+| Norwegian Environment Agency (Miljødirektoratet) | Protected areas, access bans, motor traffic rules, bird cliff speed limits, landing sites | [NLOD](https://data.norge.no/nlod/en/2.0) |
 | Norwegian Mapping Authority (Kartverket) | Nautical charts (raster) — **not for navigation** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Esri and its data partners | World Imagery basemap | [Esri terms of use](https://www.esri.com/en-us/legal/terms/full-master-agreement). Not open data: the images are shown through our own servers and you may not download, export, copy, store offline or reuse them, or use them to build another service |
 | Holfuy | Weather station observations | [Holfuy API terms](https://holfuy.com/en/terms#API): name Holfuy as the source and link to the station's page |
