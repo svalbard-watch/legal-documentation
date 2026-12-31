@@ -18,7 +18,7 @@ confidential details.**
 5. **Review.** Code Owners (UNIS DPO, legal adviser, project lead) must approve. Merging without approval is blocked.
 6. **Release.** Automatic on merge. If a document's `version` was bumped and it
    is `approved` with `effective_date` and `last_reviewed` set and a changelog
-   entry, the tag `privacy-policy-vX.Y.Z` / `terms-of-use-vX.Y.Z` and a GitHub
+   entry, the tag `privacy-policy-vX.Y.Z` / `terms-of-service-vX.Y.Z` and a GitHub
    Release with the document as PDF are created. Never tag or release by hand.
 7. **Notify.** If the PR template says users must be notified, coordinate with the app team before the change goes live.
 

@@ -4,10 +4,14 @@ Apply under Settings > Rules > Rulesets (or Settings > Branches) for `main`.
 
 ## Rules for `main`
 
-- Require a pull request before merging, with at least 1 approval.
-- Require review from Code Owners (see `.github/CODEOWNERS`).
+- Require a pull request before merging. The required approving review count is 0:
+  approval comes from the team reviewers below, not from a global count.
+- Do not enable "Require review from Code Owners" (not available here). The
+  team reviewers below enforce the approvals. `.github/CODEOWNERS` only requests
+  reviews.
 - Dismiss stale approvals when new commits are pushed.
-- Require approval of the most recent push by someone other than the pusher.
+- Do not require approval of the most recent reviewable push: the legal
+  reviewers edit the documents themselves and then approve.
 - Require status checks to pass: `markdownlint`, `links`, `frontmatter`, `team-approvals`.
 - Require branches to be up to date before merging.
 - Require conversation resolution.
@@ -16,7 +20,7 @@ Apply under Settings > Rules > Rulesets (or Settings > Branches) for `main`.
 
 ## Tags
 
-Add a tag ruleset for `privacy-policy-v*` and `terms-of-use-v*` that blocks
+Add a tag ruleset for `privacy-policy-v*` and `terms-of-service-v*` that blocks
 deletion and updates, so a published version cannot be moved or removed.
 Nobody tags by hand: tags are created by the `release` workflow with the default
 `GITHUB_TOKEN`.
@@ -52,8 +56,9 @@ In the ruleset for `main`, under "Require a pull request", add one
 "Required reviewers" entry per team (`unisdpo`, `unislegal`, `swprojectlead`),
 each with a minimum of 1 approval and these file patterns:
 
-- `unisdpo` and `unislegal`: `privacy_policy_*.md`, `term_of_use_*.md`, `CHANGELOG.md`
-- `swprojectlead`: the same three, plus `.github/**` and `scripts/**`
+- `unisdpo` and `unislegal`: `privacy_policy_*.md`, `terms_of_service_*.md`, `CHANGELOG.md`
+- `swprojectlead`: the same three, plus `.github/**`, `scripts/**` and `*`
+  (so the project lead approves every PR)
 
 ### CI enforcement (`team-approvals`)
 
@@ -104,7 +109,7 @@ previous `main` and releases it when all of these hold:
 - the front-matter `version` changed (or the file is new),
 - `status` is `approved`, and `effective_date` and `last_reviewed` are set,
 - `CHANGELOG.md` has an entry for that version (otherwise the run fails),
-- the tag `privacy-policy-vX.Y.Z` / `terms-of-use-vX.Y.Z` does not exist yet.
+- the tag `privacy-policy-vX.Y.Z` / `terms-of-service-vX.Y.Z` does not exist yet.
 
 Drafts and in-review bumps are skipped silently. For each release the workflow
 builds a PDF per language file (pandoc and weasyprint), creates the tag on the

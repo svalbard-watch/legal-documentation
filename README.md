@@ -1,6 +1,6 @@
 # legal-documentation
 
-Privacy Policy and Terms of Use for Svalbard Watch, for the instance hosted by
+Privacy Policy and Terms of Service for Svalbard Watch, for the instance hosted by
 the University Centre in Svalbard (UNIS).
 
 > This repository is public for our own use only. It does **not** accept outside
@@ -11,8 +11,8 @@ the University Centre in Svalbard (UNIS).
 
 | Document | File | Status |
 | --- | --- | --- |
-| Privacy Policy (English) | [privacy_policy_EN.md](privacy_policy_EN.md) | Draft placeholder |
-| Terms of Use (English) | [term_of_use_EN.md](term_of_use_EN.md) | Draft placeholder |
+| Privacy Policy (English) | [privacy_policy_EN.md](privacy_policy_EN.md) | Approved, effective 4 January 2027 |
+| Terms of Service (English) | [terms_of_service_EN.md](terms_of_service_EN.md) | Approved, effective 4 January 2027 |
 
 A Norwegian version (`_NO`) may be added later, once confirmed.
 
@@ -26,7 +26,7 @@ below). Development can follow `main`.
 ## Updating
 
 1. Open an issue with the matching form (**Data processing change** or
-   **Terms of use change**).
+   **Terms of service change**).
 2. A maintainer edits the markdown on a branch and opens a PR linked to the issue.
 3. The PR needs approval from the Code Owners (UNIS DPO, legal adviser, project lead).
 4. After merge, tag the release. See [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -35,5 +35,5 @@ below). Development can follow `main`.
 
 Each document has front-matter (`version`, `status`, `effective_date`,
 `last_reviewed`) and its own tag series: `privacy-policy-vX.Y.Z` and
-`terms-of-use-vX.Y.Z`. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+`terms-of-service-vX.Y.Z`. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 Branch protection setup is described in [docs/branch-protection.md](docs/branch-protection.md).

@@ -1,7 +1,7 @@
-name: Terms of use change
-description: A change to the Terms of Use
+name: Terms of service change
+description: A change to the Terms of Service
 title: "[Terms] "
-labels: ["terms-of-use", "needs-legal"]
+labels: ["terms-of-service", "needs-legal"]
 body:
   - type: markdown
     attributes:

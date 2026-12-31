@@ -12,7 +12,7 @@ Drafts and in-review bumps are skipped silently. A bumped, approved document
 with a missing changelog entry fails the run.
 
 Output in outdir (default: release/):
-  tags.txt                 one tag per line (privacy-policy-vX.Y.Z / terms-of-use-vX.Y.Z)
+  tags.txt                 one tag per line (privacy-policy-vX.Y.Z / terms-of-service-vX.Y.Z)
   <tag>/files.tsv          file, version, status, effective_date
   <tag>/notes.md           release notes from CHANGELOG.md
 """
@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from check_frontmatter import parse  # noqa: E402
 
-DOC_TYPES = {"privacy_policy": "privacy-policy-v", "term_of_use": "terms-of-use-v"}
+DOC_TYPES = {"privacy_policy": "privacy-policy-v", "terms_of_service": "terms-of-service-v"}
 UNSET = (None, "", "null")
 
 
