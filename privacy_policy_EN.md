@@ -67,7 +67,7 @@ The Service does **not** use your device's GPS or location services.
 
 We use Umami, an open-source analytics tool, hosted by UNIS on its own servers (section 4). We use it to understand how the Service is used, to learn which devices it is used on, and to find bugs.
 
-**When statistics are collected.** After you accept the Terms of Service, the Service asks whether you agree to share usage statistics. Nothing is sent to Umami until you answer yes: what the Service records before your answer stays in your browser's memory, and is sent only if you say yes, or discarded if you say no. Closing the question counts as no. If your browser sends **Do Not Track** or **Global Privacy Control**, you are not asked and nothing is collected. If what we collect changes, we ask you again.
+**When statistics are collected.** After you accept the Terms of Service, the Service asks whether you agree to share usage statistics. Nothing is sent to Umami until you answer yes: what the Service records before your answer stays in your browser's memory, and is sent only if you say yes, or discarded if you say no. These events are limited to the start of the introduction tour and acceptance of the Terms of Service. Closing the question counts as no. If your browser sends **Do Not Track** or **Global Privacy Control**, you are not asked and nothing is collected. If what we collect changes, we ask you again.
 
 **What is collected for each visit:**
 
